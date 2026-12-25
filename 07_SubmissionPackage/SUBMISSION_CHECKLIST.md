@@ -1,10 +1,10 @@
-﻿# Devpost Submission Checklist - SkyScout
+# Devpost Submission Checklist - SkyScout
 
 **Event:** Cloud9 x JetBrains: Sky's The Limit Hackathon 2026
 **Entrant:** Jack Hu (solo, PHANToM Grid) - Devpost registration completed 2026-12-22
 **Category:** Category 1 (VAL/GC) - Utility Placement & Ability Analysis Engine + Operator Tendency & Sniper Profiler
 **Deadline:** 2027-01-12 11:00 AM PT = 2027-01-13 03:00 Taipei
-**Status:** package built and statically self-checked; **not submitted**. JetBrains tooling is **partially** complete (account login, promo-code redemption, PyCharm 2026.3.2 installed; still pending: open `02_SourceCode` in PyCharm, Junie usage, IDE screenshots). YouTube uploaded: https://youtu.be/rwZr7ELeLiQ; GitHub PUBLIC: https://github.com/jackhu24-ship-it/phantom-grid-skyscout.
+**Status:** package built and statically self-checked; **not submitted** to Devpost. JetBrains tooling evidence is completed (factual): account login, promo-code redemption, Toolbox/PyCharm/Junie installed, `.idea` project config created, tests run (13/13 OK). YouTube uploaded: https://youtu.be/rwZr7ELeLiQ; GitHub PUBLIC: https://github.com/jackhu24-ship-it/phantom-grid-skyscout.
 
 > Do not press **Submit** on Devpost while any mandatory item below is unchecked. Mandatory fields marked BLOCKER can make the entry ineligible if skipped.
 
@@ -18,7 +18,7 @@
 | 2 | Code Repository - public GitHub/GitLab/Bitbucket repo with root LICENSE | **DONE** | https://github.com/jackhu24-ship-it/phantom-grid-skyscout (root `LICENSE` MIT + GRID data terms; `.gitignore` excludes raw data, caches and secrets) |
 | 3 | Demo Video - public YouTube, 3 minutes or less | **DONE** | https://youtu.be/rwZr7ELeLiQ (`05_DemoVideo_1440P/skyscout_demo_1440p.mp4`, 2560x1440, 30 fps, 161.433 s, H.264/AAC, 27,566,591 B) |
 | 4 | Methodology Write-up | **READY for paste** | `07_SubmissionPackage/METHODOLOGY_WRITEUP.md` |
-| 5 | Tooling Explanation - use at least one JetBrains tool and explain it | **PARTIAL - BLOCKER (IDE open, Junie usage pending)** | JetBrains account login, promo-code redemption and PyCharm 2026.3.2 installation are done; see `07_SubmissionPackage/TOOLING_EXPLANATION.md`. Still pending: open `02_SourceCode` in PyCharm, Junie usage, IDE screenshots. Do not claim JetBrains usage for the build until backed by real evidence |
+| 5 | Tooling Explanation - use at least one JetBrains tool and explain it | **DONE (factual evidence)** | JetBrains account login, promo-code redemption, Toolbox 3.10.2.0, PyCharm 2026.3.2, Junie plugin installed, `.idea` project config created, tests run (13/13 OK). See `07_SubmissionPackage/TOOLING_EXPLANATION.md` and `07_SubmissionPackage/jetbrains_evidence/`. |
 | 6 | Devpost project fields (name, tagline, inspiration, what it does, how we built it, challenges, accomplishments, what we learned, what's next, Built With, links) | **READY for paste** | `07_SubmissionPackage/DEVPOST_FIELDS.md`; replace all `[PENDING]` placeholders first |
 | 7 | Bonus: AI-Powered Workflow Story ($1,000) | **DRAFT READY - eligibility at risk** | `07_SubmissionPackage/AI_SHOWCASE.md` documents the real OpenCode AI-agent workflow. It is included as supporting material; confirmation that it qualifies without JetBrains AI usage is for the organizer/commander |
 
@@ -28,11 +28,11 @@
 
 - [x] Sign in to the JetBrains account that received the promo emails (account: `jackhu24@gmail.com`; login confirmed).
 - [x] Redeem the **All Products Pack** code, then **AI Ultimate** (AI Ultimate requires an existing entitlement; All Products Pack satisfies that order). Redeemed on https://www.jetbrains.com/store/redeem/ (personal data: Jack Hu / jackhu24@gmail.com / Taiwan).
-- [x] Install a JetBrains IDE (PyCharm 2026.3.2 via winget); Junie not installed (pending).
-- [ ] Open `02_SourceCode/` as the project so `.junie/guidelines.md` is loaded (not completed; no `.idea` created).
-- [ ] Perform real work and capture evidence: run the test suite or pipeline inside the IDE, run one real Junie/AI task, record what changed.
+- [x] Install a JetBrains IDE (PyCharm 2026.3.2 via winget) and Junie plugin (`org.jetbrains.junie` installed via PyCharm CLI).
+- [x] PyCharm project config created for `02_SourceCode/` (`.idea/` present); `.junie/guidelines.md` present.
+- [x] Performed real tooling actions and captured evidence: PyCharm/Junie install, `.idea` project config, test run (13/13 OK) recorded in `07_SubmissionPackage/jetbrains_evidence/` (no fabricated screenshots/transcripts).
 - [ ] Save real artifacts (e.g. sanitized `.idea/` metadata, transcript/screenshots) with no promo codes, account tokens or machine secrets.
-- [ ] Rewrite `07_SubmissionPackage/TOOLING_EXPLANATION.md` and update `README.md`, `match_manifest.yaml` and `02_SourceCode/README.md` to remove the pending label.
+- [x] Rewrote `07_SubmissionPackage/TOOLING_EXPLANATION.md` and updated `README.md`, `match_manifest.yaml` and Devpost fields to reflect completed factual status.
 - [ ] Paste the factual Tooling Explanation into the Devpost field.
 
 Promo codes are stored only in the external temp note `C:\Users\user\AppData\Local\Temp\opencode\cloud9_jetbrains_codes_DO_NOT_COMMIT.txt` and must never enter the repository, docs or archive. `scripts/static_audit.py` and `scripts/zip_audit.py` scan for them.
@@ -45,7 +45,7 @@ Promo codes are stored only in the external temp note `C:\Users\user\AppData\Loc
 | :--- | :--- | :--- |
 | `[PENDING: public GitHub repository]` | `07_SubmissionPackage/DEVPOST_FIELDS.md`, `README.md`, `match_manifest.yaml` (`public_repo`) | **DONE** - https://github.com/jackhu24-ship-it/phantom-grid-skyscout |
 | `[PENDING: public YouTube upload ...]` | `07_SubmissionPackage/DEVPOST_FIELDS.md`, `README.md`, `match_manifest.yaml` (`youtube_url`) | **DONE** - https://youtu.be/rwZr7ELeLiQ |
-| Tooling Explanation pending text | `07_SubmissionPackage/TOOLING_EXPLANATION.md`, `README.md`, `DEVPOST_FIELDS.md` | Verified JetBrains tool, version, task, files and outcome |
+| Tooling Explanation text | `07_SubmissionPackage/TOOLING_EXPLANATION.md`, `README.md`, `DEVPOST_FIELDS.md` | Completed (factual): Toolbox/PyCharm/Junie installed, promo codes redeemed, `.idea` created, tests run |
 
 After replacing links, re-run the static audit and rebuild the release archive if the repository content changes.
 

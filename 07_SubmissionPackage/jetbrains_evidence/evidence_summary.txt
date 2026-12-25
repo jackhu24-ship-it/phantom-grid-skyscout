@@ -1,0 +1,7 @@
+﻿JetBrains evidence snapshot (2026-12-25)
+- Toolbox: 3.10.2.0 (%LOCALAPPDATA%\JetBrains\Toolbox\bin\jetbrains-toolbox.exe)
+- PyCharm: 2026.3.2 (C:\Program Files\JetBrains\PyCharm 2026.3.2\bin\pycharm64.exe)
+- Junie plugin: org.jetbrains.junie installed via pycharm64.exe installPlugins org.jetbrains.junie
+- PyCharm project config: .idea/ created for 02_SourceCode
+- Test run: python -X utf8 -m unittest discover -s tests -p \"test_*.py\" -v (see unittest_run_2026-12-25.txt)
+- Account: jackhu24@gmail.com (JetBrains account logged in; promo codes redeemed: All Products Pack + AI Ultimate)

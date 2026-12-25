@@ -1,4 +1,4 @@
-﻿# SkyScout v0.1.0 Release Notes
+# SkyScout v0.1.0 Release Notes
 
 **Event:** Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 (Category 1: VAL/GC)
 **Entrant:** Jack Hu (solo, PHANToM Grid)
@@ -13,12 +13,12 @@
 | :--- | :--- |
 | Archive | `10_Releases/skyscout_v0.1.0.zip` |
 | Top-level folder | `skyscout_v0.1.0/` |
-| Entries | 60 |
-| Archive size | 30,242,088 B |
-| Archive SHA-256 | `defa2b537e908e787d729ab8ae13e0fb607d52efd72b831aaa3f0cb13b953fe5` |
+| Entries | 67 |
+| Archive size | 30,245,465 B |
+| Archive SHA-256 | `cec0d3da67ec1a54bfeb45eb96088ea34b26b398441249614fd0addb735b2a29` |
 | `testzip()` | `None` (clean) |
 | `zip_audit.py` | 10/10 checks OK (maker-side archive audit re-run 2026-12-25; independent verification recorded in `handoff01.md` Q46) |
-| `SHA256SUMS.txt` | 59 payload entries (matches archive entries) |
+| `SHA256SUMS.txt` | 66 payload entries (matches archive entries) |
 | Build command | `cd 02_SourceCode; python -X utf8 scripts/build_release.py` |
 | Audit command | `cd 02_SourceCode; python -X utf8 scripts/zip_audit.py ..\10_Releases\skyscout_v0.1.0.zip` |
 

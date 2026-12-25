@@ -3,7 +3,7 @@ Scope: Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 - SkyScout 0.1.0
 Rule 291 notice: unit tests are NOT executed here; independent verification, publication and landing are pending Antigravity.
 
 [01] Layout and 10 drawers
-  OK    10/10 drawers non-empty - 01_Specs=7, 02_SourceCode=27, 03_CoverImage_16x9=1, 04_Slides_PDF=2, 05_DemoVideo_1440P=2, 06_LiveApp=6, 07_SubmissionPackage=5, 08_AuditReceipts=5, 09_ChaosReports=1, 10_Releases=2
+  OK    10/10 drawers non-empty - 01_Specs=7, 02_SourceCode=32, 03_CoverImage_16x9=1, 04_Slides_PDF=2, 05_DemoVideo_1440P=2, 06_LiveApp=6, 07_SubmissionPackage=7, 08_AuditReceipts=5, 09_ChaosReports=1, 10_Releases=2
   OK    required files present (58 checked) - none missing
   INFO  JetBrains tooling evidence - PENDING (account login, promo-code redemption and real tool use not performed; see 07_SubmissionPackage/TOOLING_EXPLANATION.md)
 
@@ -36,16 +36,16 @@ Rule 291 notice: unit tests are NOT executed here; independent verification, pub
   OK    README.md links all 10 drawers - 10/10 drawer links present
   OK    README.md embeds the cover image link - 03_CoverImage_16x9/cover_16x9.png
   OK    README.md has verification, security and submission link sections
-  OK    English deliverables CJK scan (53 text files) - 0 CJK characters
+  OK    English deliverables CJK scan (56 text files) - 0 CJK characters
   OK    local Markdown links (15 files) - 64 local links checked, 0 broken, 0 anchor links ignored
 
 [07] Raw-data, cache, size and secret scans
-  OK    raw-data extensions absent (61 repo files) - 0 files with .zst/.zstd/.jsonl/.parquet/.feather/.sqlite*/.duckdb/.db
+  OK    raw-data extensions absent (68 repo files) - 0 files with .zst/.zstd/.jsonl/.parquet/.feather/.sqlite*/.duckdb/.db
   OK    no Python cache artifacts in repo - 0 __pycache__ directories, 0 .pyc files
   OK    no archives outside 10_Releases - 0 archive files outside 10_Releases
   OK    no local dataset mirror directories inside event tree - 0 dataset directories
-  OK    no file >= 100 MB (61 files scanned) - largest: 05_DemoVideo_1440P/skyscout_demo_1440p.mp4 (27,566,591 B); 0 files >= 100,000,000 B
-  OK    JetBrains promo-code strings absent from repo files - 2 external tokens checked against 61 files; 0 matches
+  OK    no file >= 100 MB (68 files scanned) - largest: 05_DemoVideo_1440P/skyscout_demo_1440p.mp4 (27,566,591 B); 0 files >= 100,000,000 B
+  OK    JetBrains promo-code strings absent from repo files - 2 external tokens checked against 68 files; 0 matches
   OK    no secret-like or promo-code file names in repo - 0 matches
   OK    .gitignore covers raw-data, cache and promo-code patterns - root and 02_SourceCode ignore rules verified
 

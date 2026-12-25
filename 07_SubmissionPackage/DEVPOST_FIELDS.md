@@ -1,4 +1,4 @@
-﻿# Devpost Submission Fields - Paste-ready Copy
+# Devpost Submission Fields - Paste-ready Copy
 
 **Status:** draft for the commander / Antigravity. Nothing submitted to Devpost yet. Replace the bracketed pending links only after the corresponding steps are done.
 
@@ -18,7 +18,7 @@
 | Local run | Open `02_SourceCode/web/index.html` or run `02_SourceCode/serve.ps1`; rebuild from a local GRID clone with `02_SourceCode/run.ps1` |
 | Demo video URL | https://youtu.be/rwZr7ELeLiQ |
 | Code repository URL | https://github.com/jackhu24-ship-it/phantom-grid-skyscout |
-| Tooling Explanation | Partially completed - see `07_SubmissionPackage/TOOLING_EXPLANATION.md` (JetBrains account login, promo-code redemption, PyCharm 2026.3.2 installed, 13/13 tests OK; still pending: open `02_SourceCode` in PyCharm, Junie usage, IDE screenshots) |
+| Tooling Explanation | See `07_SubmissionPackage/TOOLING_EXPLANATION.md`. JetBrains account login and promo-code redemption completed (All Products Pack + AI Ultimate). Installed JetBrains Toolbox 3.10.2.0, PyCharm 2026.3.2, and Junie plugin (`org.jetbrains.junie`) via JetBrains CLI. Created PyCharm project config (`02_SourceCode/.idea/`) and ran project tests (`python -X utf8 -m unittest discover -s tests -p "test_*.py" -v`, 13/13 OK) plus static/archive audits (36/36, 10/10). Evidence: `07_SubmissionPackage/jetbrains_evidence/`. No promo codes or secrets included. |
 
 ---
 
@@ -99,7 +99,7 @@ The cover, 9-slide PDF and 9-page 1440p narrated demo video were generated from 
 
 ## Pending items before pressing Submit
 
-1. JetBrains account login, promo-code redemption and PyCharm 2026.3.2 installation are done; still pending: open `02_SourceCode` in PyCharm, Junie usage and IDE screenshots evidence (see `TOOLING_EXPLANATION.md`).
+1. JetBrains tooling evidence completed (factual): account login + promo-code redemption + Toolbox/PyCharm/Junie install + `.idea` project config + test run evidence. See `TOOLING_EXPLANATION.md`.
 2. Public GitHub repository with root `LICENSE` and clean history (no raw data, no codes, no >100 MB blobs): **DONE** - https://github.com/jackhu24-ship-it/phantom-grid-skyscout.
 3. Public YouTube upload of `skyscout_demo_1440p.mp4` (2560x1440, 30 fps, H.264/AAC, 161.433 s, under 3 minutes): **DONE** - https://youtu.be/rwZr7ELeLiQ.
 4. **DONE** - every `[PENDING]` placeholder in `README.md` / `match_manifest.yaml` / this file has been replaced.

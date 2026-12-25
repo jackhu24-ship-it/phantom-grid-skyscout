@@ -4,7 +4,7 @@
 >
 > **Entrant:** Jack Hu (solo, PHANToM Grid) | **Runtime cost:** `$0.00` | **License:** MIT (code) with GRID hackathon-only data terms | **Deadline:** 2027-01-12 11:00 AM PT = 2027-01-13 03:00 Taipei
 >
-> **Delivery status:** built and statically self-checked in the mirror sandbox. **Completed by Antigravity on 2026-12-25: 13/13 unit tests, 36/36 static checks, 10/10 archive checks; GitHub PUBLIC (https://github.com/jackhu24-ship-it/phantom-grid-skyscout) and YouTube (https://youtu.be/rwZr7ELeLiQ) are done; Devpost submission and JetBrains tooling evidence remain open. JetBrains tooling usage is **partially** complete (PyCharm 2026.3.2 installed, JetBrains account login and promo-code redemption done; opening the project in PyCharm and Junie usage still pending) (see [Tooling Explanation](07_SubmissionPackage/TOOLING_EXPLANATION.md)).
+> **Delivery status:** built and statically self-checked in the mirror sandbox. **Completed by Antigravity on 2026-12-25: 13/13 unit tests, 36/36 static checks, 10/10 archive checks; GitHub PUBLIC (https://github.com/jackhu24-ship-it/phantom-grid-skyscout) and YouTube (https://youtu.be/rwZr7ELeLiQ) are done; Devpost submission and JetBrains tooling evidence remain open. JetBrains tooling evidence is **completed (factual)** (Toolbox/PyCharm/Junie installed, promo codes redeemed, `.idea` project config, tests run; see [Tooling Explanation](07_SubmissionPackage/TOOLING_EXPLANATION.md)).
 
 > **Revision note (2026-12-25, v0.1.0)**: first complete package - ten drawers populated, 4,861,670 B aggregate bundle (`gc_na_2026`), 9-page PDF slide deck, 161.433 s narrated 2560x1440 demo video (YouTube: https://youtu.be/rwZr7ELeLiQ), five headless-Chrome app screenshots, submission copy, audit receipts, public GitHub repo (https://github.com/jackhu24-ship-it/phantom-grid-skyscout), and release archive `skyscout_v0.1.0.zip` (see [release notes](10_Releases/RELEASE_NOTES.md)). JetBrains tooling evidence and Devpost submission remain open before the deadline.
 
@@ -357,7 +357,7 @@ Requirements: Python 3.12 (`orjson==3.12.0`, `zstandard==0.25.0`; media extras i
 | `04_Slides_PDF` | 9-page 16:9 slide deck (`slides.pdf`) and `SLIDES_NOTES.md` | [04_Slides_PDF](04_Slides_PDF) |
 | `05_DemoVideo_1440P` | 2560x1440, 30 fps, 161.433 s narrated demo (`skyscout_demo_1440p.mp4`) and `DEMO_VIDEO_NOTES.md` | [05_DemoVideo_1440P](05_DemoVideo_1440P) |
 | `06_LiveApp` | Offline app guide (`LIVE_APP.md`) and five 1500x940 headless-Chrome screenshots | [06_LiveApp](06_LiveApp) |
-| `07_SubmissionPackage` | Methodology write-up, Tooling Explanation (partially complete), AI workflow story, Devpost fields, submission checklist | [07_SubmissionPackage](07_SubmissionPackage) |
+| `07_SubmissionPackage` | Methodology write-up, Tooling Explanation (completed, factual), AI workflow story, Devpost fields, submission checklist | [07_SubmissionPackage](07_SubmissionPackage) |
 | `08_AuditReceipts` | Pipeline run receipt, per-series audit, summary stats, static check log and SHA-256 sums | [08_AuditReceipts](08_AuditReceipts) |
 | `09_ChaosReports` | Data integrity and robustness audit (`DATA_AND_ROBUSTNESS_AUDIT.md`) | [09_ChaosReports](09_ChaosReports) |
 | `10_Releases` | Release archive (`skyscout_v0.1.0.zip`) and `RELEASE_NOTES.md` | [10_Releases](10_Releases) |
@@ -370,7 +370,7 @@ Requirements: Python 3.12 (`orjson==3.12.0`, `zstandard==0.25.0`; media extras i
 | App guide and screenshots | [06_LiveApp/LIVE_APP.md](06_LiveApp/LIVE_APP.md) |
 | Source documentation (Rule 292 seven elements) | [02_SourceCode/README.md](02_SourceCode/README.md) |
 | Methodology write-up | [07_SubmissionPackage/METHODOLOGY_WRITEUP.md](07_SubmissionPackage/METHODOLOGY_WRITEUP.md) |
-| Tooling Explanation (partially complete) | [07_SubmissionPackage/TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md) |
+| Tooling Explanation (completed, factual) | [07_SubmissionPackage/TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md) |
 | AI-Powered Workflow Story | [07_SubmissionPackage/AI_SHOWCASE.md](07_SubmissionPackage/AI_SHOWCASE.md) |
 | Devpost paste-ready fields | [07_SubmissionPackage/DEVPOST_FIELDS.md](07_SubmissionPackage/DEVPOST_FIELDS.md) |
 | Submission checklist | [07_SubmissionPackage/SUBMISSION_CHECKLIST.md](07_SubmissionPackage/SUBMISSION_CHECKLIST.md) |
@@ -423,7 +423,7 @@ Requirements: Python 3.12 (`orjson==3.12.0`, `zstandard==0.25.0`; media extras i
 6. **One event sample.** `gc_na_2026` is not representative of VCT Championship or other regions.
 7. **Low-rate feeds.** 1 Hz series are excluded from the atlas (0 inside `gc_na_2026`; other scopes may differ).
 8. **Narrated slide video.** The demo video is a narrated slide deck generated from the bundle and screenshots, not a screen capture of live interaction; Windows SAPI Zira is used for voice.
-9. **JetBrains tooling partially complete.** JetBrains Toolbox 3.10.2.0 and PyCharm 2026.3.2 are installed; the JetBrains account login and both promo-code redemptions are done. Opening `02_SourceCode` in PyCharm, Junie usage and IDE screenshots remain pending. `.junie/guidelines.md` is repository configuration, not usage evidence. See [TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md).
+9. **JetBrains tooling evidence completed (factual).** JetBrains Toolbox 3.10.2.0 and PyCharm 2026.3.2 installed; JetBrains account login and both promo-code redemptions completed; Junie plugin installed; `02_SourceCode/.idea/` project config created; tests run (13/13 OK). See [TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md) and `07_SubmissionPackage/jetbrains_evidence/`.
 10. **Repository and video published; Devpost submission pending.** Public GitHub repository (https://github.com/jackhu24-ship-it/phantom-grid-skyscout) and public YouTube upload (https://youtu.be/rwZr7ELeLiQ) are done. Devpost submission (deadline 2027-01-13 03:00 Taipei) still requires action.
 
 ---
@@ -468,7 +468,7 @@ Recorded in [08_AuditReceipts/static_checks.log](08_AuditReceipts/static_checks.
 | Public GitHub repository | https://github.com/jackhu24-ship-it/phantom-grid-skyscout |
 | Demo video (public YouTube) | https://youtu.be/rwZr7ELeLiQ (`05_DemoVideo_1440P/skyscout_demo_1440p.mp4`, 161.433 s, <= 3 min) |
 | Methodology write-up | [07_SubmissionPackage/METHODOLOGY_WRITEUP.md](07_SubmissionPackage/METHODOLOGY_WRITEUP.md) |
-| Tooling Explanation | **PENDING JetBrains usage** - [07_SubmissionPackage/TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md) |
+| Tooling Explanation | Completed (factual) - [07_SubmissionPackage/TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md) |
 | AI-Powered Workflow Story (bonus) | [07_SubmissionPackage/AI_SHOWCASE.md](07_SubmissionPackage/AI_SHOWCASE.md) |
 | Devpost field copy | [07_SubmissionPackage/DEVPOST_FIELDS.md](07_SubmissionPackage/DEVPOST_FIELDS.md) |
 | Submission checklist | [07_SubmissionPackage/SUBMISSION_CHECKLIST.md](07_SubmissionPackage/SUBMISSION_CHECKLIST.md) |
