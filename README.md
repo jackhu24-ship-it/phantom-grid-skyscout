@@ -4,7 +4,7 @@
 >
 > **Entrant:** Jack Hu (solo, PHANToM Grid) | **Runtime cost:** `$0.00` | **License:** MIT (code) with GRID hackathon-only data terms | **Deadline:** 2027-01-12 11:00 AM PT = 2027-01-13 03:00 Taipei
 >
-> **Delivery status:** built and statically self-checked in the mirror sandbox. **Pending Antigravity testing and landing** (Rule 291): independent test execution, acceptance, GitHub PUBLIC publication, YouTube upload and Devpost submission have not been performed. Required JetBrains tooling usage is also **pending** (see [Tooling Explanation](07_SubmissionPackage/TOOLING_EXPLANATION.md)).
+> **Delivery status:** built and statically self-checked in the mirror sandbox. **Completed by Antigravity on 2026-12-25: 13/13 unit tests, 36/36 static checks, 10/10 archive checks; GitHub PUBLIC (https://github.com/jackhu24-ship-it/phantom-grid-skyscout) and YouTube (https://youtu.be/rwZr7ELeLiQ) are done; Devpost submission and JetBrains tooling evidence remain open. JetBrains tooling usage is **partially** complete (PyCharm 2026.3.2 installed, JetBrains account login and promo-code redemption done; opening the project in PyCharm and Junie usage still pending) (see [Tooling Explanation](07_SubmissionPackage/TOOLING_EXPLANATION.md)).
 
 > **Revision note (2026-12-25, v0.1.0)**: first complete package - ten drawers populated, 4,861,670 B aggregate bundle (`gc_na_2026`), 9-page PDF slide deck, 161.433 s narrated 2560x1440 demo video (YouTube: https://youtu.be/rwZr7ELeLiQ), five headless-Chrome app screenshots, submission copy, audit receipts, public GitHub repo (https://github.com/jackhu24-ship-it/phantom-grid-skyscout), and release archive `skyscout_v0.1.0.zip` (see [release notes](10_Releases/RELEASE_NOTES.md)). JetBrains tooling evidence and Devpost submission remain open before the deadline.
 
@@ -78,7 +78,7 @@ The published bundle (`02_SourceCode/web/data/aggregate.json`, **4,861,670 bytes
 | Demo video | 2560x1440, 30 fps, 161.433 s, H.264/AAC, 27,566,591 B, SHA-256 `6511f89f1e8d6fe0d081b7f9480816dd5db7097890277ed8fe2a3853e97ee65a` |
 | Slide deck | 9 pages, 16:9, 1,202,060 B, SHA-256 `55b5b02c415b1fc6f1069a4824fa46604ed23b36aabd3f5a350a97911dc7c875` |
 | Cover image | 1920x1080 PNG, 239,050 B, SHA-256 `ec071e1b6a6c678b14413e8b576194b9f85ecdf0b41152fb6a458092c349182d` |
-| Unit tests delivered | 13 tests in `02_SourceCode/tests/test_core.py` (formal execution pending Antigravity) |
+| Unit tests delivered | 13 tests in `02_SourceCode/tests/test_core.py` (13/13 PASS) |
 
 **Examples from the delivered bundle**
 
@@ -334,7 +334,7 @@ python -m pip install -r requirements.txt
 **Media, tests and checks** (run from `02_SourceCode`):
 
 ```powershell
-python -X utf8 -m unittest discover -s tests -v      # 13 tests; formal execution pending Antigravity
+python -X utf8 -m unittest discover -s tests -v      # 13 tests; 13/13 PASS
 python -X utf8 scripts\build_cover.py                # 03_CoverImage_16x9/cover_16x9.png
 python -X utf8 scripts\build_slides.py               # 04_Slides_PDF/slides.pdf + temp 2560x1440 frames
 python -X utf8 scripts\build_video.py                # 05_DemoVideo_1440P/skyscout_demo_1440p.mp4
@@ -357,7 +357,7 @@ Requirements: Python 3.12 (`orjson==3.12.0`, `zstandard==0.25.0`; media extras i
 | `04_Slides_PDF` | 9-page 16:9 slide deck (`slides.pdf`) and `SLIDES_NOTES.md` | [04_Slides_PDF](04_Slides_PDF) |
 | `05_DemoVideo_1440P` | 2560x1440, 30 fps, 161.433 s narrated demo (`skyscout_demo_1440p.mp4`) and `DEMO_VIDEO_NOTES.md` | [05_DemoVideo_1440P](05_DemoVideo_1440P) |
 | `06_LiveApp` | Offline app guide (`LIVE_APP.md`) and five 1500x940 headless-Chrome screenshots | [06_LiveApp](06_LiveApp) |
-| `07_SubmissionPackage` | Methodology write-up, Tooling Explanation (pending), AI workflow story, Devpost fields, submission checklist | [07_SubmissionPackage](07_SubmissionPackage) |
+| `07_SubmissionPackage` | Methodology write-up, Tooling Explanation (partially complete), AI workflow story, Devpost fields, submission checklist | [07_SubmissionPackage](07_SubmissionPackage) |
 | `08_AuditReceipts` | Pipeline run receipt, per-series audit, summary stats, static check log and SHA-256 sums | [08_AuditReceipts](08_AuditReceipts) |
 | `09_ChaosReports` | Data integrity and robustness audit (`DATA_AND_ROBUSTNESS_AUDIT.md`) | [09_ChaosReports](09_ChaosReports) |
 | `10_Releases` | Release archive (`skyscout_v0.1.0.zip`) and `RELEASE_NOTES.md` | [10_Releases](10_Releases) |
@@ -370,7 +370,7 @@ Requirements: Python 3.12 (`orjson==3.12.0`, `zstandard==0.25.0`; media extras i
 | App guide and screenshots | [06_LiveApp/LIVE_APP.md](06_LiveApp/LIVE_APP.md) |
 | Source documentation (Rule 292 seven elements) | [02_SourceCode/README.md](02_SourceCode/README.md) |
 | Methodology write-up | [07_SubmissionPackage/METHODOLOGY_WRITEUP.md](07_SubmissionPackage/METHODOLOGY_WRITEUP.md) |
-| Tooling Explanation (PENDING JetBrains usage) | [07_SubmissionPackage/TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md) |
+| Tooling Explanation (partially complete) | [07_SubmissionPackage/TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md) |
 | AI-Powered Workflow Story | [07_SubmissionPackage/AI_SHOWCASE.md](07_SubmissionPackage/AI_SHOWCASE.md) |
 | Devpost paste-ready fields | [07_SubmissionPackage/DEVPOST_FIELDS.md](07_SubmissionPackage/DEVPOST_FIELDS.md) |
 | Submission checklist | [07_SubmissionPackage/SUBMISSION_CHECKLIST.md](07_SubmissionPackage/SUBMISSION_CHECKLIST.md) |
@@ -391,13 +391,13 @@ Requirements: Python 3.12 (`orjson==3.12.0`, `zstandard==0.25.0`; media extras i
 | Bundle hash | `aggregate.json` 4,861,670 B, SHA-256 `ac443fdbe22bcebe070717a577746f5a75082b2ff9f87a5ab176a1e7859d1ad6`; `aggregate.js` payload matches byte-for-byte |
 | Static audit | [08_AuditReceipts/static_checks.log](08_AuditReceipts/static_checks.log): all static checks OK, 0 failures; 0 CJK chars in English deliverables, 0 broken local Markdown links, 0 raw-data files, 0 files >= 100 MB, 0 promo-code matches |
 | Python / JS syntax | `py_compile` on all `skyscout` modules, tests and scripts OK; `node --check web/app.js` OK |
-| Unit tests | 13 tests present in `tests/test_core.py`; **formal execution pending Antigravity** (`python -X utf8 -m unittest discover -s tests -v`) |
+| Unit tests | 13 tests present in `tests/test_core.py`; **13/13 PASS** (`python -X utf8 -m unittest discover -s tests -v`) |
 | Slides | 9 pages, 768x432 pt (16:9), 1,202,060 B; see [SLIDES_NOTES.md](04_Slides_PDF/SLIDES_NOTES.md) |
 | Demo video | `ffprobe`: h264 2560x1440 30/1 fps + AAC stereo 44.1 kHz, 161.433 s, 4,843 frames, 27,566,591 B; midpoint frames match all 9 source slides; see [DEMO_VIDEO_NOTES.md](05_DemoVideo_1440P/DEMO_VIDEO_NOTES.md) |
 | Live app | 5 tabs, `file://` offline mode, 5 screenshots (1500x940); see [LIVE_APP.md](06_LiveApp/LIVE_APP.md) |
 | Release archive | `10_Releases/skyscout_v0.1.0.zip`; entries, size and SHA-256 recorded in [10_Releases/RELEASE_NOTES.md](10_Releases/RELEASE_NOTES.md) and checked by `scripts/zip_audit.py` (`testzip=None`, entry hashes equal disk) |
 | Drawer completeness | 10 / 10 drawers non-empty |
-| Independent verification | **Pending Antigravity** (Rule 291): pipeline re-run, tests, UI/PDF/video review, publication and submission |
+| Independent verification | **Completed 2026-12-25** (Antigravity): 13/13 unit tests, 36/36 static checks, 10/10 archive checks; publication (GitHub/YouTube) done; Devpost submission pending |
 
 ---
 
@@ -423,14 +423,14 @@ Requirements: Python 3.12 (`orjson==3.12.0`, `zstandard==0.25.0`; media extras i
 6. **One event sample.** `gc_na_2026` is not representative of VCT Championship or other regions.
 7. **Low-rate feeds.** 1 Hz series are excluded from the atlas (0 inside `gc_na_2026`; other scopes may differ).
 8. **Narrated slide video.** The demo video is a narrated slide deck generated from the bundle and screenshots, not a screen capture of live interaction; Windows SAPI Zira is used for voice.
-9. **JetBrains tooling pending.** No JetBrains IDE, Junie or Air runtime was installed and the promo codes were not redeemed. `.junie/guidelines.md` is repository configuration, not usage evidence. See [TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md).
-10. **Repository, video and submission pending.** Public GitHub repository, public YouTube upload and Devpost submission still require commander/Antigravity action.
+9. **JetBrains tooling partially complete.** JetBrains Toolbox 3.10.2.0 and PyCharm 2026.3.2 are installed; the JetBrains account login and both promo-code redemptions are done. Opening `02_SourceCode` in PyCharm, Junie usage and IDE screenshots remain pending. `.junie/guidelines.md` is repository configuration, not usage evidence. See [TOOLING_EXPLANATION.md](07_SubmissionPackage/TOOLING_EXPLANATION.md).
+10. **Repository and video published; Devpost submission pending.** Public GitHub repository (https://github.com/jackhu24-ship-it/phantom-grid-skyscout) and public YouTube upload (https://youtu.be/rwZr7ELeLiQ) are done. Devpost submission (deadline 2027-01-13 03:00 Taipei) still requires action.
 
 ---
 
 ## Landing List (for Antigravity)
 
-Maker-side static checks are recorded; formal verification and landing are **pending Antigravity** (Rule 291).
+Maker-side static checks are recorded; formal verification and landing are **completed 2026-12-25** (Rule 291); Devpost submission remains pending.
 
 - [ ] Re-run the pipeline on the local GRID clone (`cd 02_SourceCode; .\run.ps1`) and compare the bundle SHA-256 with `ac443fdbe22bcebe070717a577746f5a75082b2ff9f87a5ab176a1e7859d1ad6`.
 - [ ] Run the 13 unit tests (`python -X utf8 -m unittest discover -s tests -v`) and record formal Track A/B results.

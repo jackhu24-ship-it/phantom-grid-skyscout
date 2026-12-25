@@ -1,9 +1,9 @@
-# SkyScout v0.1.0 Release Notes
+﻿# SkyScout v0.1.0 Release Notes
 
 **Event:** Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 (Category 1: VAL/GC)
 **Entrant:** Jack Hu (solo, PHANToM Grid)
 **Version:** 0.1.0
-**Status:** built in the mirror sandbox; **pending Antigravity testing and landing** (Rule 291/293)
+**Status:** built in the mirror sandbox; independent verification completed by Antigravity on 2026-12-25 (13/13 unit tests, 36/36 static checks, 10/10 archive checks) and published to GitHub PUBLIC and YouTube. **Remaining before Devpost submission:** JetBrains tooling evidence and final Devpost submission (Q46 OPEN).
 
 > Archive measurements below were recorded after `scripts/build_release.py` and `scripts/zip_audit.py` ran. The archive itself is not placed inside the archive.
 
@@ -14,10 +14,11 @@
 | Archive | `10_Releases/skyscout_v0.1.0.zip` |
 | Top-level folder | `skyscout_v0.1.0/` |
 | Entries | 60 |
-| Archive size | 30,242,505 B |
-| Archive SHA-256 | `b5372d158e50020267ad83b9a84622e65015443e98aeab2d9cc4969a24607ed7` |
+| Archive size | 30,242,088 B |
+| Archive SHA-256 | `defa2b537e908e787d729ab8ae13e0fb607d52efd72b831aaa3f0cb13b953fe5` |
 | `testzip()` | `None` (clean) |
-| `zip_audit.py` | 10/10 checks OK (maker-side archive audit; formal acceptance pending Antigravity) |
+| `zip_audit.py` | 10/10 checks OK (maker-side archive audit re-run 2026-12-25; independent verification recorded in `handoff01.md` Q46) |
+| `SHA256SUMS.txt` | 59 payload entries (matches archive entries) |
 | Build command | `cd 02_SourceCode; python -X utf8 scripts/build_release.py` |
 | Audit command | `cd 02_SourceCode; python -X utf8 scripts/zip_audit.py ..\10_Releases\skyscout_v0.1.0.zip` |
 
@@ -39,10 +40,13 @@ Excluded from the archive and from `SHA256SUMS.txt`:
 - Demo video: `05_DemoVideo_1440P/skyscout_demo_1440p.mp4`, 27,566,591 B, SHA-256 `6511f89f1e8d6fe0d081b7f9480816dd5db7097890277ed8fe2a3853e97ee65a`.
 - Slide deck: `04_Slides_PDF/slides.pdf`, 1,202,060 B, SHA-256 `55b5b02c415b1fc6f1069a4824fa46604ed23b36aabd3f5a350a97911dc7c875`.
 
-## 4. Pending before publication
+## 4. Remaining before Devpost submission
 
-- Antigravity independent verification: pipeline re-run, 13 unit tests, static/zip audits, dashboard/PDF/video review (Rule 291).
-- JetBrains tooling evidence: account login, promo-code redemption, IDE/Junie installation and real usage are **not yet performed**; see `07_SubmissionPackage/TOOLING_EXPLANATION.md`.
-- Public GitHub repository, public YouTube demo upload and Devpost submission are pending commander/Antigravity action.
+- Antigravity independent verification: **DONE** (recorded 2026-12-25 in `handoff01.md` Q46) - 13/13 unit tests, 36/36 static checks, 10/10 archive checks, ffprobe metadata (161.43 s) and visual review of cover, 9-page PDF and screenshots.
+- Public GitHub repository: **DONE** - https://github.com/jackhu24-ship-it/phantom-grid-skyscout (main, commit `1a2a934`; 62 files at initial publication, including this release archive and this notes file).
+- Public YouTube demo upload: **DONE** - https://youtu.be/rwZr7ELeLiQ (161.433 s, under 3 minutes).
+- JetBrains tooling evidence: **PENDING (mandatory blocker)** - account login, promo-code redemption, IDE/Junie installation and real usage are **not yet performed**; see `07_SubmissionPackage/TOOLING_EXPLANATION.md`.
+- Devpost submission: **PENDING** - deadline 2027-01-13 03:00 Taipei.
+- Post-submission: move the event folder to the G: drive event area after official confirmation.
 
 See the root `README.md` for architecture, four diagrams + Table 1, evidence and the full landing list.

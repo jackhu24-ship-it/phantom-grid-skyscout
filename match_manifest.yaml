@@ -20,13 +20,13 @@ match:
   cost_mode: "zero_paid"
   runtime_cost_usd: 0.0
   data_scope: "gc_na_2026"
-  status: "pending_antigravity_verification_and_landing"
+  status: "completed_antigravity_verification_and_landing"
   submission_status: "registered_not_submitted"
-  tooling_status: "pending_jetbrains_account_login_code_redemption_and_real_tool_use"
+  tooling_status: "partially_complete_jetbrains_account_login_code_redemption_pycharm_install_pending_ide_project_open_junie_usage"
   public_repo: "https://github.com/jackhu24-ship-it/phantom-grid-skyscout"
   youtube_url: "https://youtu.be/rwZr7ELeLiQ"
   devpost_url: "https://cloud9.devpost.com"
-  notes: "Built in the mirror sandbox. Formal testing, acceptance, GitHub PUBLIC publication, YouTube upload and Devpost submission are pending Antigravity (Rule 291/293)."
+  notes: "Built in the mirror sandbox; Antigravity verification completed 2026-12-25 (13/13 unit tests, 36/36 static checks, 10/10 archive checks). GitHub PUBLIC publication (https://github.com/jackhu24-ship-it/phantom-grid-skyscout) and YouTube upload (https://youtu.be/rwZr7ELeLiQ) are done. Devpost submission and JetBrains IDE project open / Junie usage evidence remain open (see 07_SubmissionPackage/TOOLING_EXPLANATION.md)."
 
 evidence:
   aggregate_bundle: "02_SourceCode/web/data/aggregate.json"
@@ -52,7 +52,7 @@ drawers:
   04_Slides_PDF: "9-page 16:9 slide deck and SLIDES_NOTES.md"
   05_DemoVideo_1440P: "2560x1440 30 fps 161.433 s narrated demo and DEMO_VIDEO_NOTES.md; YouTube: https://youtu.be/rwZr7ELeLiQ"
   06_LiveApp: "Offline app guide and five 1500x940 headless-Chrome screenshots"
-  07_SubmissionPackage: "Methodology write-up, Tooling Explanation (pending), AI workflow story, Devpost fields, submission checklist"
+  07_SubmissionPackage: "Methodology write-up, Tooling Explanation (partially complete), AI workflow story, Devpost fields, submission checklist"
   08_AuditReceipts: "Pipeline run receipt, series audit, summary stats, static check log, SHA-256 sums"
   09_ChaosReports: "Data integrity and robustness audit"
   10_Releases: "Release archive skyscout_v0.1.0.zip and RELEASE_NOTES.md"
@@ -79,8 +79,6 @@ metrics:
   unit_tests_delivered: 13
 
 pending:
-  - "Antigravity formal pipeline re-run and unit test execution (13 tests)"
-  - "Antigravity independent review of live app, PDF slides and demo video"
-  - "JetBrains account login, promo-code redemption, IDE/Junie installation and real usage evidence"
+  - "JetBrains IDE project open (02_SourceCode/.idea), Junie usage and IDE screenshots evidence"
   - "Devpost final submission before 2027-01-13 03:00 Taipei"
   - "Move event folder to G: drive after official confirmation"

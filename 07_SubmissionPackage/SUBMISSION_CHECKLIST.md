@@ -1,10 +1,10 @@
-# Devpost Submission Checklist - SkyScout
+﻿# Devpost Submission Checklist - SkyScout
 
 **Event:** Cloud9 x JetBrains: Sky's The Limit Hackathon 2026
 **Entrant:** Jack Hu (solo, PHANToM Grid) - Devpost registration completed 2026-12-22
 **Category:** Category 1 (VAL/GC) - Utility Placement & Ability Analysis Engine + Operator Tendency & Sniper Profiler
 **Deadline:** 2027-01-12 11:00 AM PT = 2027-01-13 03:00 Taipei
-**Status:** package built in the mirror sandbox; **not submitted**. One blocker remains open: JetBrains tooling usage evidence (YouTube uploaded: https://youtu.be/rwZr7ELeLiQ; GitHub PUBLIC: https://github.com/jackhu24-ship-it/phantom-grid-skyscout).
+**Status:** package built and statically self-checked; **not submitted**. JetBrains tooling is **partially** complete (account login, promo-code redemption, PyCharm 2026.3.2 installed; still pending: open `02_SourceCode` in PyCharm, Junie usage, IDE screenshots). YouTube uploaded: https://youtu.be/rwZr7ELeLiQ; GitHub PUBLIC: https://github.com/jackhu24-ship-it/phantom-grid-skyscout.
 
 > Do not press **Submit** on Devpost while any mandatory item below is unchecked. Mandatory fields marked BLOCKER can make the entry ineligible if skipped.
 
@@ -18,7 +18,7 @@
 | 2 | Code Repository - public GitHub/GitLab/Bitbucket repo with root LICENSE | **DONE** | https://github.com/jackhu24-ship-it/phantom-grid-skyscout (root `LICENSE` MIT + GRID data terms; `.gitignore` excludes raw data, caches and secrets) |
 | 3 | Demo Video - public YouTube, 3 minutes or less | **DONE** | https://youtu.be/rwZr7ELeLiQ (`05_DemoVideo_1440P/skyscout_demo_1440p.mp4`, 2560x1440, 30 fps, 161.433 s, H.264/AAC, 27,566,591 B) |
 | 4 | Methodology Write-up | **READY for paste** | `07_SubmissionPackage/METHODOLOGY_WRITEUP.md` |
-| 5 | Tooling Explanation - use at least one JetBrains tool and explain it | **BLOCKER - PENDING** | JetBrains account login, promo-code redemption, IDE/Junie installation and real tool use have **not** happened. See `07_SubmissionPackage/TOOLING_EXPLANATION.md` for the completion runbook. Do not claim JetBrains usage until backed by real evidence |
+| 5 | Tooling Explanation - use at least one JetBrains tool and explain it | **PARTIAL - BLOCKER (IDE open, Junie usage pending)** | JetBrains account login, promo-code redemption and PyCharm 2026.3.2 installation are done; see `07_SubmissionPackage/TOOLING_EXPLANATION.md`. Still pending: open `02_SourceCode` in PyCharm, Junie usage, IDE screenshots. Do not claim JetBrains usage for the build until backed by real evidence |
 | 6 | Devpost project fields (name, tagline, inspiration, what it does, how we built it, challenges, accomplishments, what we learned, what's next, Built With, links) | **READY for paste** | `07_SubmissionPackage/DEVPOST_FIELDS.md`; replace all `[PENDING]` placeholders first |
 | 7 | Bonus: AI-Powered Workflow Story ($1,000) | **DRAFT READY - eligibility at risk** | `07_SubmissionPackage/AI_SHOWCASE.md` documents the real OpenCode AI-agent workflow. It is included as supporting material; confirmation that it qualifies without JetBrains AI usage is for the organizer/commander |
 
@@ -26,10 +26,10 @@
 
 ## 2. JetBrains tooling blocker (mandatory)
 
-- [ ] Sign in to the JetBrains account that received the promo emails.
-- [ ] Redeem the **All Products Pack** code, then **AI Ultimate** (AI Ultimate requires an existing entitlement; All Products Pack satisfies that order).
-- [ ] Install a JetBrains IDE (PyCharm for the Python pipeline, WebStorm for the static JS dashboard) and Junie or the JetBrains AI plugin if entitled.
-- [ ] Open `02_SourceCode/` as the project so `.junie/guidelines.md` is loaded.
+- [x] Sign in to the JetBrains account that received the promo emails (account: `jackhu24@gmail.com`; login confirmed).
+- [x] Redeem the **All Products Pack** code, then **AI Ultimate** (AI Ultimate requires an existing entitlement; All Products Pack satisfies that order). Redeemed on https://www.jetbrains.com/store/redeem/ (personal data: Jack Hu / jackhu24@gmail.com / Taiwan).
+- [x] Install a JetBrains IDE (PyCharm 2026.3.2 via winget); Junie not installed (pending).
+- [ ] Open `02_SourceCode/` as the project so `.junie/guidelines.md` is loaded (not completed; no `.idea` created).
 - [ ] Perform real work and capture evidence: run the test suite or pipeline inside the IDE, run one real Junie/AI task, record what changed.
 - [ ] Save real artifacts (e.g. sanitized `.idea/` metadata, transcript/screenshots) with no promo codes, account tokens or machine secrets.
 - [ ] Rewrite `07_SubmissionPackage/TOOLING_EXPLANATION.md` and update `README.md`, `match_manifest.yaml` and `02_SourceCode/README.md` to remove the pending label.

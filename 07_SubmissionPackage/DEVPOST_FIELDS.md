@@ -1,6 +1,6 @@
-# Devpost Submission Fields - Paste-ready Copy
+﻿# Devpost Submission Fields - Paste-ready Copy
 
-**Status:** draft for the commander / Antigravity. Nothing here has been submitted. Replace the bracketed pending links only after the corresponding steps are done.
+**Status:** draft for the commander / Antigravity. Nothing submitted to Devpost yet. Replace the bracketed pending links only after the corresponding steps are done.
 
 ---
 
@@ -18,7 +18,7 @@
 | Local run | Open `02_SourceCode/web/index.html` or run `02_SourceCode/serve.ps1`; rebuild from a local GRID clone with `02_SourceCode/run.ps1` |
 | Demo video URL | https://youtu.be/rwZr7ELeLiQ |
 | Code repository URL | https://github.com/jackhu24-ship-it/phantom-grid-skyscout |
-| Tooling Explanation | `[PENDING: JetBrains account login, code redemption, real IDE/Junie/Air use; see TOOLING_EXPLANATION.md]` |
+| Tooling Explanation | Partially completed - see `07_SubmissionPackage/TOOLING_EXPLANATION.md` (JetBrains account login, promo-code redemption, PyCharm 2026.3.2 installed, 13/13 tests OK; still pending: open `02_SourceCode` in PyCharm, Junie usage, IDE screenshots) |
 
 ---
 
@@ -93,14 +93,14 @@ The cover, 9-slide PDF and 9-page 1440p narrated demo video were generated from 
 
 ## 10. Additional information to paste if a field is provided
 
-> SkyScout is an independent hackathon project and is not affiliated with or endorsed by Riot Games, Cloud9, JetBrains or GRID. It uses the GRID Cloud9 x JetBrains hackathon dataset under its hackathon licence and publishes only aggregate counts and rates. No raw event rows, per-event coordinates, credentials or promo codes are included in the repository or release archive. Status at packaging: verified by the builder's static checks only; independent test execution, public repository publication, YouTube upload and Devpost submission are pending Antigravity.
+> SkyScout is an independent hackathon project and is not affiliated with or endorsed by Riot Games, Cloud9, JetBrains or GRID. It uses the GRID Cloud9 x JetBrains hackathon dataset under its hackathon licence and publishes only aggregate counts and rates. No raw event rows, per-event coordinates, credentials or promo codes are included in the repository or release archive. Status at packaging: independently verified by Antigravity (13/13 unit tests, 36/36 static checks, 10/10 archive checks); public repository publication (https://github.com/jackhu24-ship-it/phantom-grid-skyscout) and YouTube upload (https://youtu.be/rwZr7ELeLiQ) are done; Devpost submission is pending.
 
 ---
 
 ## Pending items before pressing Submit
 
-1. JetBrains account login, promo-code redemption, real tool use and Tooling Explanation rewrite (mandatory).
+1. JetBrains account login, promo-code redemption and PyCharm 2026.3.2 installation are done; still pending: open `02_SourceCode` in PyCharm, Junie usage and IDE screenshots evidence (see `TOOLING_EXPLANATION.md`).
 2. Public GitHub repository with root `LICENSE` and clean history (no raw data, no codes, no >100 MB blobs): **DONE** - https://github.com/jackhu24-ship-it/phantom-grid-skyscout.
 3. Public YouTube upload of `skyscout_demo_1440p.mp4` (2560x1440, 30 fps, H.264/AAC, 161.433 s, under 3 minutes): **DONE** - https://youtu.be/rwZr7ELeLiQ.
-4. Replace every `[PENDING]` placeholder above and in `README.md` / `match_manifest.yaml`.
-5. Antigravity independent tests and final submission review before the deadline: 2027-01-12 11:00 AM PT = 2027-01-13 03:00 Taipei.
+4. **DONE** - every `[PENDING]` placeholder in `README.md` / `match_manifest.yaml` / this file has been replaced.
+5. Antigravity independent tests completed 2026-12-25 (13/13 unit tests, 36/36 static checks, 10/10 archive checks); final submission review and Devpost submission before the deadline: 2027-01-12 11:00 AM PT = 2027-01-13 03:00 Taipei.
