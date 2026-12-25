@@ -1,0 +1,16 @@
+# Local caches and raw-data mirrors (the repo root .gitignore is authoritative)
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.zst
+*.zstd
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+stl-grid-data/
+stl-hackathon-2026-grid-starter/
+cloud9_jetbrains_codes*
+.env
+*.env

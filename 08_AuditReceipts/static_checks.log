@@ -1,0 +1,61 @@
+SkyScout static audit (maker-side structural checks only; not formal acceptance)
+Scope: Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 - SkyScout 0.1.0
+Rule 291 notice: unit tests are NOT executed here; independent verification, publication and landing are pending Antigravity.
+
+[01] Layout and 10 drawers
+  OK    10/10 drawers non-empty - 01_Specs=7, 02_SourceCode=27, 03_CoverImage_16x9=1, 04_Slides_PDF=2, 05_DemoVideo_1440P=2, 06_LiveApp=6, 07_SubmissionPackage=5, 08_AuditReceipts=5, 09_ChaosReports=1, 10_Releases=2
+  OK    required files present (58 checked) - none missing
+  INFO  JetBrains tooling evidence - PENDING (account login, promo-code redemption and real tool use not performed; see 07_SubmissionPackage/TOOLING_EXPLANATION.md)
+
+[02] Python syntax (py_compile)
+  OK    py_compile OK on 14/14 files - skyscout=6, tests=1, scripts=7
+
+[03] JavaScript syntax (node --check)
+  OK    node --check 02_SourceCode/web/app.js - web/app.js exit 0
+
+[04] Data bundle, receipts and schema
+  OK    aggregate.json SHA-256 and size - 4,861,670 B, sha256 ac443fdbe22bcebe070717a577746f5a75082b2ff9f87a5ab176a1e7859d1ad6
+  OK    aggregate.js wrapper matches aggregate.json - wrapper payload equals aggregate.json
+  OK    aggregate.json schema keys and row counts - keys=[meta,teams,utility,ability,operator_players,operator_cells,comps,team_rounds,players]; teams=26, utility=78052, ability=6556, operator_players=80, operator_cells=1737, comps=476, team_rounds=304, players=125
+  OK    bundle grid, windows and thresholds - 12x12 grid, 8 sectors from East CCW, 6s/6s/3s windows, gates 5 casts / 5 OP rounds
+  OK    bundle QA: qa_all_ok=true and 7/7 gates true - qa_all_ok=True, gates=7/7
+  OK    bundle meta.counts match the delivered run - 82 series, 196 games, 4,017 rounds, 126,344 casts, 1,062 kills, 885 deaths
+  OK    pipeline_run.json parsed; output hash/size match aggregate.json - runtime_seconds=324.77, output=aggregate.json
+  OK    pipeline_run.json counts, scope and qa_all_ok - runtime=324.77 s, series_rows=82
+  OK    series_audit.json 82 rows consistent with totals - rounds 4,017 == resolved 4,017; dropped 16; low_rate 0; atlas 82/82; supplement 126,344/135,844
+  OK    summary_stats.json consistent (26 teams, 12 maps, 109 abilities, 1,527 OP rounds) - qa_all_ok=True, op_rounds_total=1527
+  OK    narration.json parsed (9 English narration segments) - segments=9
+
+[05] Unit test inventory (not executed here)
+  OK    test methods inventoried in tests/test_core.py - 13 tests present; NOT executed by this static audit; formal run pending Antigravity
+
+[06] Markdown deliverables, diagrams and links
+  OK    README.md required sections present - 17 headings checked
+  OK    README.md embeds 4 Mermaid diagrams matching 01_Specs/*.mmd - mermaid_blocks=4; source files matched=4/4
+  OK    README.md embeds Table 1 (resource defense matrix) - markdown_rows=12, csv_rows=12
+  OK    README.md links all 10 drawers - 10/10 drawer links present
+  OK    README.md embeds the cover image link - 03_CoverImage_16x9/cover_16x9.png
+  OK    README.md has verification, security and submission link sections
+  OK    English deliverables CJK scan (53 text files) - 0 CJK characters
+  OK    local Markdown links (15 files) - 64 local links checked, 0 broken, 0 anchor links ignored
+
+[07] Raw-data, cache, size and secret scans
+  OK    raw-data extensions absent (61 repo files) - 0 files with .zst/.zstd/.jsonl/.parquet/.feather/.sqlite*/.duckdb/.db
+  OK    no Python cache artifacts in repo - 0 __pycache__ directories, 0 .pyc files
+  OK    no archives outside 10_Releases - 0 archive files outside 10_Releases
+  OK    no local dataset mirror directories inside event tree - 0 dataset directories
+  OK    no file >= 100 MB (61 files scanned) - largest: 05_DemoVideo_1440P/skyscout_demo_1440p.mp4 (27,566,591 B); 0 files >= 100,000,000 B
+  OK    JetBrains promo-code strings absent from repo files - 2 external tokens checked against 61 files; 0 matches
+  OK    no secret-like or promo-code file names in repo - 0 matches
+  OK    .gitignore covers raw-data, cache and promo-code patterns - root and 02_SourceCode ignore rules verified
+
+[08] Media metadata
+  OK    cover_16x9.png 1920x1080 PNG and hash - PNG 1920x1080, 239,050 B, sha256 ec071e1b6a6c678b14413e8b576194b9f85ecdf0b41152fb6a458092c349182d
+  OK    five live-app screenshots 1500x940 PNG - shot_comp_ledger.png=1500x940, shot_method_evidence.png=1500x940, shot_operator_profiler.png=1500x940, shot_scouting_brief.png=1500x940, shot_utility_atlas.png=1500x940
+  OK    slides.pdf 9 pages, 16:9 (768x432 pt) and hash - pages=9, page=(768.0, 432.0), 1,202,060 B, sha256 55b5b02c415b1fc6f1069a4824fa46604ed23b36aabd3f5a350a97911dc7c875
+  OK    demo video h264 2560x1440 30 fps + AAC, 161.433 s, 4,843 frames and hash - h264 2560x1440 30/1 fps, packets=4843, aac 44100 Hz 2 ch, 161.433333 s, 27,566,591 B, sha256 6511f89f1e8d6fe0d081b7f9480816dd5db7097890277ed8fe2a3853e97ee65a
+  INFO  release archive - 10_Releases/skyscout_v0.1.0.zip and 08_AuditReceipts/SHA256SUMS.txt are produced by scripts/build_release.py after this log and verified by scripts/zip_audit.py
+
+[09] Summary
+  checks: 36 run, 36 OK, 0 FAIL, 0 SKIP
+  result: STATIC OK (maker-side static/structural checks only; NOT formal PASS; independent verification pending Antigravity)

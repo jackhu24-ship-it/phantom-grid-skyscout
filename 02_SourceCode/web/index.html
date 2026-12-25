@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyScout — VALORANT Utility &amp; Operator Scouting Cockpit</title>
+<meta name="description" content="SkyScout turns GRID VALORANT event data into coach-readable utility placement heatmaps, Operator profiles and counter-strat briefs.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/>
+      <circle cx="24" cy="24" r="13" fill="none" stroke="currentColor" stroke-width="2" opacity=".6"/>
+      <path d="M24 3v10M24 35v10M3 24h10M35 24h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="24" cy="24" r="4.5" fill="currentColor"/>
+      <path d="M27 21l14-14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".85"/>
+      <circle cx="24" cy="24" r="2" fill="#0b1220"/>
+    </svg>
+    <div>
+      <div class="brand-title">SkyScout<span class="brand-dot">.</span></div>
+      <div class="brand-sub">VALORANT utility placement &amp; Operator scouting cockpit</div>
+    </div>
+  </div>
+  <div class="scope-chips" id="scopeChips" aria-label="Dataset summary">
+    <div class="chip"><span class="chip-k">Series</span><span class="chip-v" id="statSeries">–</span></div>
+    <div class="chip"><span class="chip-k">Maps played</span><span class="chip-v" id="statGames">–</span></div>
+    <div class="chip"><span class="chip-k">Rounds</span><span class="chip-v" id="statRounds">–</span></div>
+    <div class="chip"><span class="chip-k">Qualified casts</span><span class="chip-v" id="statCasts">–</span></div>
+    <div class="chip"><span class="chip-k">Operator kills</span><span class="chip-v" id="statOpKills">–</span></div>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="SkyScout views">
+  <button class="tab is-active" role="tab" aria-selected="true" data-tab="utility" id="tabbtn-utility">Utility Atlas</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="operator" id="tabbtn-operator">Operator Profiler</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="comps" id="tabbtn-comps">Comp Ledger</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="brief" id="tabbtn-brief">Scouting Brief</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="method" id="tabbtn-method">Method &amp; Evidence</button>
+</nav>
+
+<div id="loadError" class="banner banner-error" hidden></div>
+<div id="lowRateBanner" class="banner" hidden></div>
+
+<main id="main">
+  <!-- ============================== UTILITY ATLAS ============================== -->
+  <section id="tab-utility" class="tab-panel is-active" role="tabpanel" aria-labelledby="tabbtn-utility">
+    <div class="filterbar card">
+      <div class="field">
+        <label for="teamSelect">Team</label>
+        <select id="teamSelect"></select>
+      </div>
+      <div class="field">
+        <label for="mapSelect">Map</label>
+        <select id="mapSelect"></select>
+      </div>
+      <div class="field">
+        <label for="sideSelect">Side</label>
+        <select id="sideSelect">
+          <option value="0">Attack</option>
+          <option value="1">Defense</option>
+        </select>
+      </div>
+      <div class="field field-wide">
+        <label for="abilitySelect">Ability</label>
+        <select id="abilitySelect"></select>
+      </div>
+      <div class="field">
+        <label for="classSelect">Class</label>
+        <select id="classSelect">
+          <option value="all">All classes</option>
+          <option value="smoke">Smoke</option>
+          <option value="flash">Flash</option>
+          <option value="molly">Molly / AoE damage</option>
+          <option value="info">Info / recon</option>
+          <option value="trap">Trap / setup</option>
+          <option value="wall">Wall</option>
+          <option value="mobility">Mobility</option>
+          <option value="heal">Heal / sustain</option>
+          <option value="buff">Buff / stim</option>
+          <option value="antiu">Anti-utility</option>
+          <option value="ultimate">Ultimate</option>
+        </select>
+      </div>
+      <div class="field field-wide">
+        <label>Map metric</label>
+        <div class="segmented" id="metricButtons" role="group" aria-label="Map heat metric">
+          <button data-metric="volume" class="is-active">Cast volume</button>
+          <button data-metric="conv">Kill conv.</button>
+          <button data-metric="punish">Caster punished</button>
+          <button data-metric="dmg">Dmg / cast</button>
+          <button data-metric="win">Round win</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-atlas">
+      <div class="card map-card">
+        <div class="card-head">
+          <div>
+            <h2 id="atlasTitle">Utility Atlas</h2>
+            <p class="sub" id="atlasSubtitle">–</p>
+          </div>
+          <div class="legend" id="atlasLegend">
+            <span class="legend-label" id="legendLow">low</span>
+            <span class="legend-bar" id="legendBar"></span>
+            <span class="legend-label" id="legendHigh">high</span>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <svg id="atlasMap" class="heatmap" viewBox="0 0 594 592" role="img" aria-label="Utility cast-origin heat grid"></svg>
+        </div>
+        <p class="note" id="atlasNote"></p>
+      </div>
+
+      <div class="stack">
+        <div class="card spotlight" id="abilitySpotlight">
+          <div class="card-head">
+            <div>
+              <h2 id="spotTitle">Ability spotlight</h2>
+              <p class="sub" id="spotSub">–</p>
+            </div>
+            <span class="badge" id="spotClass">–</span>
+          </div>
+          <div class="stat-row" id="spotStats"></div>
+          <div class="hint-box" id="spotHint"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 id="tableTitle">Top setups</h2>
+              <p class="sub" id="tableSub">–</p>
+            </div>
+            <div class="sector-legend" aria-label="Aim sector legend">
+              <span>E →</span><span>NE ↗</span><span>N ↑</span><span>NW ↖</span><span>W ←</span><span>SW ↙</span><span>S ↓</span><span>SE ↘</span>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="setupTable">
+              <thead id="setupHead"></thead>
+              <tbody id="setupBody"></tbody>
+            </table>
+          </div>
+          <p class="note" id="setupNote"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== OPERATOR PROFILER ============================== -->
+  <section id="tab-operator" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-operator" hidden>
+    <div class="filterbar card">
+      <div class="field field-wide">
+        <label for="opTeamSelect">Team</label>
+        <select id="opTeamSelect"></select>
+      </div>
+      <div class="field field-wide">
+        <label for="opPlayerSelect">Operator player</label>
+        <select id="opPlayerSelect"></select>
+      </div>
+      <div class="field">
+        <label for="opMapSelect">Heatmap map</label>
+        <select id="opMapSelect"></select>
+      </div>
+      <div class="field field-wide">
+        <label>Team operator load</label>
+        <div class="inline-stats" id="opTeamSummary">–</div>
+      </div>
+    </div>
+
+    <div class="grid-op">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Squad Operator ledger</h2>
+            <p class="sub" id="opLedgerSub">–</p>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table clickable" id="opTable">
+            <thead>
+              <tr><th>Player</th><th>Agent(s)</th><th>OP rounds</th><th>Usage</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Kills / OP round</th></tr>
+            </thead>
+            <tbody id="opTableBody"></tbody>
+          </table>
+        </div>
+        <p class="note">OP rounds = buy-phase snapshots where the player held the Operator at the end of freeze time. Usage = OP rounds / rounds played. Kill distance comes from GRID kill-event positions (killer vs victim).</p>
+      </div>
+
+      <div class="stack">
+        <div class="card spotlight">
+          <div class="card-head">
+            <div>
+              <h2 id="opTitle">Operator profile</h2>
+              <p class="sub" id="opSub">–</p>
+            </div>
+            <span class="badge" id="opBadge">Operator</span>
+          </div>
+          <div class="stat-row" id="opStats"></div>
+          <div class="hint-box" id="opHint"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><div><h2>Kill distance distribution</h2><p class="sub">10 m bins from killer to victim position</p></div></div>
+          <div id="opHistogram" class="histogram"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><div><h2>Side &amp; map splits</h2><p class="sub">Rounds / kills / deaths from Operator snapshots</p></div></div>
+          <div class="split-grid">
+            <table class="data-table compact" id="opSideTable">
+              <thead><tr><th>Side</th><th>Rounds</th><th>Kills</th><th>Deaths</th><th>K/D</th></tr></thead>
+              <tbody id="opSideBody"></tbody>
+            </table>
+            <table class="data-table compact" id="opMapTable">
+              <thead><tr><th>Map</th><th>Rounds</th><th>Kills</th><th>Deaths</th><th>K/D</th></tr></thead>
+              <tbody id="opMapBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 id="opHeatTitle">Operator kill &amp; death cells</h2>
+          <p class="sub" id="opHeatSub">–</p>
+        </div>
+        <div class="legend legend-inline">
+          <span class="dot dot-kill"></span> kills
+          <span class="dot dot-death"></span> deaths
+          <span class="legend-label">cell text = K / D</span>
+        </div>
+      </div>
+      <div class="map-wrap map-wrap-wide">
+        <svg id="opMap" class="heatmap" viewBox="0 0 594 592" role="img" aria-label="Operator kill and death heat grid"></svg>
+      </div>
+      <p class="note">Kill cell = victim position at the moment of an Operator kill. Death cell = position where the Operator holder was killed. Use it to see which sightlines and post-plant spots the player repeats.</p>
+    </div>
+  </section>
+
+  <!-- ============================== COMP LEDGER ============================== -->
+  <section id="tab-comps" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-comps" hidden>
+    <div class="filterbar card">
+      <div class="field field-wide">
+        <label for="compTeamSelect">Team</label>
+        <select id="compTeamSelect"></select>
+      </div>
+      <div class="field">
+        <label for="compMapSelect">Map</label>
+        <select id="compMapSelect"></select>
+      </div>
+    </div>
+    <div class="grid-comps">
+      <div class="stack">
+        <div class="card">
+          <div class="card-head"><div><h2>Round baseline</h2><p class="sub" id="compBaseSub">Team win rate by map and side</p></div></div>
+          <div class="table-scroll">
+            <table class="data-table compact" id="compBaselineTable">
+              <thead><tr><th>Map</th><th>Side</th><th>Rounds</th><th>Wins</th><th>Win rate</th></tr></thead>
+              <tbody id="compBaselineBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div><h2>Reading the ledger</h2></div></div>
+          <p class="note" style="margin-top:0">A composition is the five-agent roster fielded at round start, grouped by map and side. Small samples are labelled <span class="tag-low">low n</span> and should be treated as leads, not conclusions. Compositions are ordered alphabetically by agent id.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <div><h2 id="compTitle">Composition performance</h2><p class="sub" id="compSub">–</p></div>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table" id="compTable">
+            <thead><tr><th>Side</th><th>Composition</th><th>Rounds</th><th>Wins</th><th>Win rate</th><th>Sample</th></tr></thead>
+            <tbody id="compBody"></tbody>
+          </table>
+        </div>
+        <p class="note">Win rate is descriptive for the selected team and map. Sample sizes are shown so a coach can decide whether a roster is a real tendency or a one-off.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SCOUTING BRIEF ============================== -->
+  <section id="tab-brief" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-brief" hidden>
+    <div class="filterbar card">
+      <div class="field field-wide">
+        <label for="briefTeamSelect">Scout team</label>
+        <select id="briefTeamSelect"></select>
+      </div>
+      <div class="field">
+        <label for="briefMapSelect">Map</label>
+        <select id="briefMapSelect"></select>
+      </div>
+      <div class="field field-wide">
+        <label>&nbsp;</label>
+        <button class="btn-primary" id="copyBriefBtn" type="button">Copy brief as Markdown</button>
+      </div>
+    </div>
+    <div class="card brief-card">
+      <div id="briefOut" class="brief"></div>
+    </div>
+  </section>
+
+  <!-- ============================== METHOD ============================== -->
+  <section id="tab-method" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-method" hidden>
+    <div class="grid-method">
+      <div class="stack">
+        <div class="card">
+          <div class="card-head"><div><h2>What SkyScout measures</h2><p class="sub">Definitions used by every view in this dashboard</p></div></div>
+          <div id="methodDefs" class="defs"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div><h2>Quality gates and thresholds</h2><p class="sub">Structural checks run at aggregate build time</p></div></div>
+          <div class="table-scroll">
+            <table class="data-table compact" id="qaTable">
+              <thead><tr><th>Check</th><th>Status</th><th>Detail</th></tr></thead>
+              <tbody id="qaBody"></tbody>
+            </table>
+          </div>
+          <p class="note" id="qaNote"></p>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="card">
+          <div class="card-head"><div><h2>Dataset coverage</h2><p class="sub" id="coverageSub">–</p></div></div>
+          <div class="table-scroll">
+            <table class="data-table compact" id="eventsTable">
+              <thead><tr><th>Event</th><th>Series</th><th>Games</th><th>Rounds</th><th>Atlas series</th></tr></thead>
+              <tbody id="eventsBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div><h2>Data licence &amp; responsible use</h2></div></div>
+          <p class="note" style="margin-top:0" id="licenseNote"></p>
+          <ul class="plain-list" id="methodNotes"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>SkyScout · <span id="footVersion">v0.1.0</span> · built for the Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 · Category 1 (VAL/GC)</span>
+  <span id="footStamp"></span>
+</footer>
+
+<script src="data/aggregate.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

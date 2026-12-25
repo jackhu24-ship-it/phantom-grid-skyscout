@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    participant CLI as cli.py
+    participant EX as extract.py
+    participant FS as GRID feed + supplement
+    participant AG as aggregate.py
+    participant OUT as aggregate.json / receipts
+    CLI->>FS: list series in scope (gc_na_2026 = 82 series)
+    loop each series (single process, sequential)
+        CLI->>EX: extract_series(data_dir, series_row)
+        EX->>FS: scan event feed once
+        Note over EX: active game = last unfinished game;<br/>round registration only on game-started-round
+        EX->>EX: drop rounds of abandoned/restarted games<br/>resolve winners from team-won-round
+        EX->>EX: read operator snapshots at round-ended-freezetime
+        EX->>FS: peek supplement (low-rate probe + rows)
+        EX->>EX: keep quality=ok, in_grid rows;<br/>cell = row-major 12x12, sector = 8x45 aim bins
+        EX-->>CLI: fragment (atlas, ability, comps, operator rows)
+    end
+    CLI->>AG: merge_fragments(fragments, scope)
+    AG->>AG: roll up utility / ability / operator / comps
+    AG->>AG: run 7 QA gates (qa_all_ok)
+    AG-->>OUT: aggregate.json + aggregate.js + pipeline_run.json
+    CLI->>OUT: series_audit.json (per-series rows)

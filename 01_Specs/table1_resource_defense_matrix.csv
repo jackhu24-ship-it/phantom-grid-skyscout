@@ -1,0 +1,13 @@
+Resource / Risk,Defense Mechanism,Threshold,Verification,Status
+Raw GRID redistribution,Aggregate-only bundle; raw globs git-ignored; no per-event positions in outputs,"0 raw rows in web/data and release zip","scripts/zip_audit.py + .gitignore inspection + bundle schema check",HOLDS (build-time)
+Abandoned or restarted games,Rounds kept only for games present in final series state,"16 abandoned rounds dropped across 82 series","08_AuditReceipts/series_audit.json; tests/test_core.py::test_feed_rounds_and_abandoned_game",HOLDS (build-time)
+Duplicate round registration,Only game-started-round counts; round-started-freezetime ignored,"rounds_resolved == rounds (4,017)","meta.counts.rounds vs series_audit sum; test_core",HOLDS (build-time)
+Low-rate (1 Hz) feeds,Declared list plus frame-gap probe > 600 ms; atlas excluded; operator ledger only,"0 low-rate series inside gc_na_2026","meta.excluded_low_rate_events; test_core::SupplementRateTests",HOLDS (build-time)
+Unknown ability ids,Fail-closed QA gate listing unmapped ids,"0 unknown of 109 abilities","meta.qa.unknown_abilities == []",HOLDS (build-time)
+Small-sample overclaim,Rate masking below gate; hatched cells; low-n tags,"MIN_SETUP_N=5 casts; MIN_OPERATOR_ROUNDS=5 OP rounds","meta.thresholds; web/app.js masking; test_core",HOLDS (build-time)
+Rollup arithmetic mismatch,Cell buckets summed to ability totals; non-additive rounds excluded from comparison,"0 mismatches","meta.qa.utility_rollup_matches_ability",HOLDS (build-time)
+Memory and runtime,Single sequential process; per-series fragments; compact column arrays; orjson + zstd,"Budget 4-8 min on 16 GB RAM","pipeline_run.json runtime_seconds=324.77; single-series peak RSS ~38 MB",MEASURED
+Secrets and promo codes,JetBrains codes kept outside the repo in a temp note; .gitignore excludes secrets/env,"0 secret files in repo or zip","static scan of repo file list and zip entries",HOLDS (build-time)
+External network and spend,Offline pipeline and offline-friendly dashboard; no paid API calls,"$0.00 spend; 0 outbound calls","imports and run log review",HOLDS (build-time)
+GitHub >100 MB blob limit,Every artifact measured before commit,"All files < 100 MB",">100MB scan across event tree and release zip; largest file is the 27,566,591 B demo video",MEASURED (zip audited)
+Data licence and attribution,GRID licence note carried in meta.license_note; no endorsement claims; derived-data boundaries documented,"Hackathon use only","01_Specs/COMPETITION_NOTES.md; README Security & Compliance",HOLDS (build-time)

@@ -1,0 +1,18 @@
+stateDiagram-v2
+    [*] --> SeriesSelected
+    SeriesSelected --> FeedParsed: event feed opened and scanned once
+    FeedParsed --> ActiveGamesResolved: games present in final series state
+    ActiveGamesResolved --> RoundsValidated: round-1..N registered only via game-started-round
+    RoundsValidated --> AbandonedDropped: rounds of absent games removed
+    AbandonedDropped --> RateClassified: declared low-rate event OR frame gap > 600 ms
+    RateClassified --> OperatorLedger: 5 Hz or 1 Hz
+    RateClassified --> AtlasJoin: 5 Hz only
+    AtlasJoin --> CastsQualified: in_grid is true AND quality == ok
+    CastsQualified --> CellSectorAssigned: row-major cell + 8-sector aim bin
+    CellSectorAssigned --> FragmentEmitted
+    OperatorLedger --> FragmentEmitted
+    FragmentEmitted --> Merged: merge_fragments across series
+    Merged --> QAGated: 7 structural checks
+    QAGated --> BundleWritten: qa_all_ok == true
+    QAGated --> [*]: qa_all_ok == false (fail closed)
+    BundleWritten --> [*]

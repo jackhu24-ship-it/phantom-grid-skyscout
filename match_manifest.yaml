@@ -1,0 +1,86 @@
+match:
+  name: "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
+  organizer: "Cloud9 and JetBrains"
+  platform: "Devpost"
+  url: "https://cloud9.devpost.com"
+  prize_usd: 6000
+  runner_up_usd: 2000
+  bonus_usd: 1000
+  deadline_pt: "2027-01-12 11:00 AM PT"
+  deadline_utc: "2027-01-12T19:00:00Z"
+  deadline_taipei: "2027-01-13T03:00:00+08:00"
+  entrant: "Jack Hu"
+  team: "solo (PHANToM Grid)"
+  solo_legal: true
+  category: "VAL/GC - Utility Placement & Ability Analysis Engine + Operator Tendency & Sniper Profiler"
+  project: "SkyScout - Utility Placement & Operator Scouting Cockpit"
+  module: "skyscout"
+  version: "0.1.0"
+  schema_version: "1.0.0"
+  cost_mode: "zero_paid"
+  runtime_cost_usd: 0.0
+  data_scope: "gc_na_2026"
+  status: "pending_antigravity_verification_and_landing"
+  submission_status: "registered_not_submitted"
+  tooling_status: "pending_jetbrains_account_login_code_redemption_and_real_tool_use"
+  public_repo: "https://github.com/jackhu24-ship-it/phantom-grid-skyscout"
+  youtube_url: "https://youtu.be/rwZr7ELeLiQ"
+  devpost_url: "https://cloud9.devpost.com"
+  notes: "Built in the mirror sandbox. Formal testing, acceptance, GitHub PUBLIC publication, YouTube upload and Devpost submission are pending Antigravity (Rule 291/293)."
+
+evidence:
+  aggregate_bundle: "02_SourceCode/web/data/aggregate.json"
+  aggregate_bundle_bytes: 4861670
+  aggregate_bundle_sha256: "ac443fdbe22bcebe070717a577746f5a75082b2ff9f87a5ab176a1e7859d1ad6"
+  pipeline_receipt: "08_AuditReceipts/pipeline_run.json"
+  series_audit: "08_AuditReceipts/series_audit.json"
+  summary_stats: "08_AuditReceipts/summary_stats.json"
+  static_checks_log: "08_AuditReceipts/static_checks.log"
+  sha256sums: "08_AuditReceipts/SHA256SUMS.txt"
+  release_notes: "10_Releases/RELEASE_NOTES.md"
+  release_archive: "10_Releases/skyscout_v0.1.0.zip"
+  cover: "03_CoverImage_16x9/cover_16x9.png"
+  slides: "04_Slides_PDF/slides.pdf"
+  demo_video: "05_DemoVideo_1440P/skyscout_demo_1440p.mp4"
+  methodology: "07_SubmissionPackage/METHODOLOGY_WRITEUP.md"
+  tooling_explanation: "07_SubmissionPackage/TOOLING_EXPLANATION.md"
+
+drawers:
+  01_Specs: "Architecture spec, competition notes, four Mermaid diagrams, resource-defense matrix"
+  02_SourceCode: "skyscout Python package, static web dashboard, 13 tests, build and audit scripts"
+  03_CoverImage_16x9: "1920x1080 cover image"
+  04_Slides_PDF: "9-page 16:9 slide deck and SLIDES_NOTES.md"
+  05_DemoVideo_1440P: "2560x1440 30 fps 161.433 s narrated demo and DEMO_VIDEO_NOTES.md; YouTube: https://youtu.be/rwZr7ELeLiQ"
+  06_LiveApp: "Offline app guide and five 1500x940 headless-Chrome screenshots"
+  07_SubmissionPackage: "Methodology write-up, Tooling Explanation (pending), AI workflow story, Devpost fields, submission checklist"
+  08_AuditReceipts: "Pipeline run receipt, series audit, summary stats, static check log, SHA-256 sums"
+  09_ChaosReports: "Data integrity and robustness audit"
+  10_Releases: "Release archive skyscout_v0.1.0.zip and RELEASE_NOTES.md"
+
+metrics:
+  series_processed: 82
+  series_requested: 82
+  games: 196
+  rounds: 4017
+  rounds_resolved: 4017
+  abandoned_rounds_dropped: 16
+  supplement_rows: 135844
+  qualified_casts: 126344
+  teams: 26
+  maps: 12
+  abilities: 109
+  unknown_abilities: 0
+  operator_players: 80
+  operator_rounds: 1527
+  operator_kills: 1062
+  operator_deaths: 885
+  runtime_seconds: 324.77
+  qa_all_ok: true
+  unit_tests_delivered: 13
+
+pending:
+  - "Antigravity formal pipeline re-run and unit test execution (13 tests)"
+  - "Antigravity independent review of live app, PDF slides and demo video"
+  - "JetBrains account login, promo-code redemption, IDE/Junie installation and real usage evidence"
+  - "Devpost final submission before 2027-01-13 03:00 Taipei"
+  - "Move event folder to G: drive after official confirmation"

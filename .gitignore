@@ -1,0 +1,40 @@
+# Raw GRID data, archives and derived row stores must never enter git
+*.zst
+*.zstd
+*.jsonl
+*.parquet
+*.feather
+*.sqlite
+*.sqlite3
+*.duckdb
+*.db
+stl-grid-data/
+stl-hackathon-2026-grid-starter/
+val/
+raw/
+*.csv.gz
+
+# Python / Node caches and environments
+**/__pycache__/
+*.py[cod]
+**/.venv/
+**/venv/
+**/.pytest_cache/
+**/.mypy_cache/
+**/node_modules/
+**/.DS_Store
+Thumbs.db
+
+# Secrets, credentials and promo codes
+.env
+*.env
+.env.*
+*secret*
+*credential*
+cloud9_jetbrains_codes*
+*.key
+*.pem
+
+# Local scratch and oversized media
+*.tmp
+*.part

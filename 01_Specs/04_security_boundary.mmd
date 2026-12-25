@@ -1,0 +1,23 @@
+flowchart LR
+    subgraph LIC["GRID dataset boundary (hackathon-only licence)"]
+        G1["Raw event feeds<br/>val/events_*.jsonl.zst"]
+        G2["Ability supplements<br/>val-ability-supplements/*.jsonl.zst"]
+    end
+    subgraph LOCAL["Local processing boundary (this machine only)"]
+        P["skyscout extract + aggregate"]
+        R["Private receipts<br/>series_audit.json, pipeline_run.json"]
+    end
+    subgraph PUB["Public artifact boundary (submission repo / zip)"]
+        A["aggregate.json / aggregate.js<br/>counts, cells, sectors, rates only"]
+        D["Dashboard HTML/CSS/JS"]
+        S["Docs, slides, cover, demo video"]
+    end
+    G1 --> P
+    G2 --> P
+    P --> R
+    P -->|"no raw rows, no per-event positions,<br/>no player coordinates"| A
+    A --> D
+    D --> S
+    X["Raw GRID files, tokens,<br/>JetBrains codes"] -. "NEVER copied (git-ignored / outside repo)" .-> PUB
+    Y["Low-rate 1 Hz series"] -. "excluded from atlas,<br/>operator ledger only" .-> A
+    Z["Cells with n < 5 casts"] -. "rates masked in UI,<br/>hatched in atlas" .-> D

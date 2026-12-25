@@ -1,0 +1,537 @@
+{
+  "scope": {
+    "id": "gc_na_2026",
+    "label": "Game Changers NA 2026 (Kickoff + Split 1 + Split 2)",
+    "events": [
+      "Game Changers NA - Kickoff 2026",
+      "Game Changers NA - Split 1 2026",
+      "Game Changers NA - Split 2 2026"
+    ],
+    "requested_series": 82,
+    "processed_series": 82,
+    "limit": null
+  },
+  "generated_at_utc": "2026-12-25T00:18:05+00:00",
+  "counts": {
+    "series": 82,
+    "games": 196,
+    "rounds": 4017,
+    "atlas_series": 82,
+    "atlas_casts": 126344,
+    "operator_kills": 1062,
+    "operator_deaths": 885,
+    "operator_kill_cells": 1062,
+    "operator_death_cells": 885
+  },
+  "distinct_teams": 26,
+  "maps": 12,
+  "abilities": 109,
+  "utility_rows": 78052,
+  "ability_rows": 6556,
+  "operator_players": 80,
+  "operator_cells": 1737,
+  "comp_rows": 476,
+  "team_round_rows": 304,
+  "player_round_rows": 125,
+  "op_rounds_total": 1527,
+  "supplement_rows": 135844,
+  "supplement_ok": 126344,
+  "atlas_rows": 92435,
+  "dropped_abandoned_rounds": 16,
+  "rounds_resolved": 4017,
+  "low_rate_series": 0,
+  "atlas_series": 82,
+  "maps_rounds": {
+    "haven": 1702,
+    "split": 1528,
+    "lotus": 1204,
+    "pearl": 906,
+    "breeze": 648,
+    "ascent": 540,
+    "bind": 428,
+    "fracture": 394,
+    "corrode": 300,
+    "abyss": 206,
+    "summit": 130,
+    "sunset": 48
+  },
+  "top_teams": [
+    {
+      "name": "FlyQuest Red",
+      "rounds": 794,
+      "wins": 423
+    },
+    {
+      "name": "Ghost Gaming",
+      "rounds": 708,
+      "wins": 346
+    },
+    {
+      "name": "Wadadaa",
+      "rounds": 566,
+      "wins": 283
+    },
+    {
+      "name": "Shopify Rebellion Gold",
+      "rounds": 524,
+      "wins": 314
+    },
+    {
+      "name": "SEN Otters",
+      "rounds": 484,
+      "wins": 245
+    },
+    {
+      "name": ":3",
+      "rounds": 467,
+      "wins": 234
+    },
+    {
+      "name": "SwimTrek Blue",
+      "rounds": 451,
+      "wins": 278
+    },
+    {
+      "name": "Cloud9 GC",
+      "rounds": 442,
+      "wins": 232
+    }
+  ],
+  "top_operator_players": [
+    {
+      "name": "StarBound",
+      "team": "Wadadaa",
+      "op_rounds": 230,
+      "op_kills": 186,
+      "op_deaths": 121,
+      "rounds_played": 566
+    },
+    {
+      "name": "edith",
+      "team": "FlyQuest Red",
+      "op_rounds": 139,
+      "op_kills": 94,
+      "op_deaths": 72,
+      "rounds_played": 733
+    },
+    {
+      "name": "CHAROD",
+      "team": "SwimTrek Blue",
+      "op_rounds": 88,
+      "op_kills": 61,
+      "op_deaths": 52,
+      "rounds_played": 418
+    },
+    {
+      "name": "Bob",
+      "team": "SwimTrek Blue",
+      "op_rounds": 82,
+      "op_kills": 60,
+      "op_deaths": 40,
+      "rounds_played": 451
+    },
+    {
+      "name": "marceline",
+      "team": "Cloud9 GC",
+      "op_rounds": 59,
+      "op_kills": 55,
+      "op_deaths": 35,
+      "rounds_played": 402
+    },
+    {
+      "name": "dodonut",
+      "team": "Shopify Rebellion Gold",
+      "op_rounds": 75,
+      "op_kills": 52,
+      "op_deaths": 45,
+      "rounds_played": 484
+    },
+    {
+      "name": "Elab0rate",
+      "team": ":3",
+      "op_rounds": 56,
+      "op_kills": 43,
+      "op_deaths": 39,
+      "rounds_played": 389
+    },
+    {
+      "name": "pangolin",
+      "team": "HyperSpeed Golden",
+      "op_rounds": 47,
+      "op_kills": 41,
+      "op_deaths": 29,
+      "rounds_played": 190
+    },
+    {
+      "name": "melya",
+      "team": "FlyQuest Red",
+      "op_rounds": 38,
+      "op_kills": 29,
+      "op_deaths": 19,
+      "rounds_played": 676
+    },
+    {
+      "name": "scaryshark",
+      "team": "100 Thieves GC",
+      "op_rounds": 18,
+      "op_kills": 27,
+      "op_deaths": 7,
+      "rounds_played": 193
+    }
+  ],
+  "cloud9_gc": {
+    "rounds": 442,
+    "wins": 232,
+    "win_rate": 0.5249,
+    "by_map_side": [
+      {
+        "map": "abyss",
+        "side": 0,
+        "rounds": 12,
+        "wins": 3
+      },
+      {
+        "map": "abyss",
+        "side": 1,
+        "rounds": 9,
+        "wins": 5
+      },
+      {
+        "map": "ascent",
+        "side": 0,
+        "rounds": 12,
+        "wins": 2
+      },
+      {
+        "map": "ascent",
+        "side": 1,
+        "rounds": 9,
+        "wins": 6
+      },
+      {
+        "map": "haven",
+        "side": 0,
+        "rounds": 43,
+        "wins": 21
+      },
+      {
+        "map": "haven",
+        "side": 1,
+        "rounds": 38,
+        "wins": 20
+      },
+      {
+        "map": "lotus",
+        "side": 0,
+        "rounds": 76,
+        "wins": 53
+      },
+      {
+        "map": "lotus",
+        "side": 1,
+        "rounds": 71,
+        "wins": 33
+      },
+      {
+        "map": "pearl",
+        "side": 0,
+        "rounds": 15,
+        "wins": 8
+      },
+      {
+        "map": "pearl",
+        "side": 1,
+        "rounds": 24,
+        "wins": 16
+      },
+      {
+        "map": "split",
+        "side": 0,
+        "rounds": 20,
+        "wins": 11
+      },
+      {
+        "map": "split",
+        "side": 1,
+        "rounds": 24,
+        "wins": 13
+      },
+      {
+        "map": "summit",
+        "side": 0,
+        "rounds": 31,
+        "wins": 17
+      },
+      {
+        "map": "summit",
+        "side": 1,
+        "rounds": 34,
+        "wins": 13
+      },
+      {
+        "map": "sunset",
+        "side": 0,
+        "rounds": 12,
+        "wins": 6
+      },
+      {
+        "map": "sunset",
+        "side": 1,
+        "rounds": 12,
+        "wins": 5
+      }
+    ],
+    "operator_players": [
+      {
+        "name": "marceline",
+        "op_rounds": 59,
+        "op_kills": 55,
+        "op_deaths": 35,
+        "maps": {
+          "lotus": [
+            13,
+            10,
+            9
+          ],
+          "pearl": [
+            11,
+            13,
+            8
+          ],
+          "haven": [
+            7,
+            7,
+            2
+          ],
+          "summit": [
+            11,
+            12,
+            5
+          ],
+          "split": [
+            8,
+            7,
+            4
+          ],
+          "sunset": [
+            5,
+            4,
+            4
+          ],
+          "ascent": [
+            4,
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "name": "yunie",
+        "op_rounds": 19,
+        "op_kills": 17,
+        "op_deaths": 11,
+        "maps": {
+          "summit": [
+            1,
+            3,
+            1
+          ],
+          "lotus": [
+            6,
+            6,
+            1
+          ],
+          "split": [
+            5,
+            4,
+            4
+          ],
+          "haven": [
+            4,
+            4,
+            3
+          ],
+          "abyss": [
+            3,
+            0,
+            2
+          ]
+        }
+      }
+    ],
+    "lotus_attack_top_abilities": [
+      {
+        "ability": "dark-cover",
+        "label": "Dark Cover",
+        "agent": "omen",
+        "class": "smoke",
+        "casts": 180,
+        "rounds": 74,
+        "conv": 36,
+        "punish": 7,
+        "win_share": 134
+      },
+      {
+        "ability": "prowler",
+        "label": "Prowler",
+        "agent": "fade",
+        "class": "info",
+        "casts": 131,
+        "rounds": 74,
+        "conv": 25,
+        "punish": 5,
+        "win_share": 95
+      },
+      {
+        "ability": "high-gear",
+        "label": "High Gear",
+        "agent": "neon",
+        "class": "mobility",
+        "casts": 119,
+        "rounds": 66,
+        "conv": 43,
+        "punish": 21,
+        "win_share": 86
+      },
+      {
+        "ability": "haunt",
+        "label": "Haunt",
+        "agent": "fade",
+        "class": "info",
+        "casts": 91,
+        "rounds": 71,
+        "conv": 20,
+        "punish": 0,
+        "win_share": 68
+      },
+      {
+        "ability": "razorvine",
+        "label": "Razorvine",
+        "agent": "vyse",
+        "class": "trap",
+        "casts": 91,
+        "rounds": 47,
+        "conv": 18,
+        "punish": 2,
+        "win_share": 64
+      },
+      {
+        "ability": "shear",
+        "label": "Shear",
+        "agent": "vyse",
+        "class": "wall",
+        "casts": 85,
+        "rounds": 70,
+        "conv": 1,
+        "punish": 0,
+        "win_share": 66
+      }
+    ],
+    "marceline": {
+      "op_rounds": 59,
+      "op_kills": 55,
+      "op_deaths": 35,
+      "rounds_played": 402,
+      "dist_hist": [
+        6,
+        16,
+        13,
+        16,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "side": {
+        "attacker": [
+          2,
+          1,
+          2
+        ],
+        "defender": [
+          57,
+          54,
+          33
+        ]
+      }
+    }
+  },
+  "qa_all_ok": true,
+  "qa": {
+    "utility_rollup_matches_ability": {
+      "ok": true,
+      "detail": 0
+    },
+    "unknown_abilities": {
+      "ok": true,
+      "detail": []
+    },
+    "comps_rounds_match_team_rounds": {
+      "ok": true,
+      "detail": 0
+    },
+    "operator_kill_cells_le_total": {
+      "ok": true,
+      "detail": [
+        1062,
+        1062
+      ]
+    },
+    "operator_death_cells_le_total": {
+      "ok": true,
+      "detail": [
+        885,
+        885
+      ]
+    },
+    "map_bounds_consistent": {
+      "ok": true,
+      "detail": [
+        "abyss",
+        "ascent",
+        "bind",
+        "breeze",
+        "corrode",
+        "fracture",
+        "haven",
+        "lotus",
+        "pearl",
+        "split",
+        "summit",
+        "sunset"
+      ]
+    },
+    "atlas_series_have_casts": {
+      "ok": true,
+      "detail": [
+        82,
+        126344
+      ]
+    }
+  },
+  "events": [
+    {
+      "event": "Game Changers NA - Kickoff 2026",
+      "series": 14,
+      "games": 39,
+      "rounds": 829,
+      "atlas_series": 14
+    },
+    {
+      "event": "Game Changers NA - Split 1 2026",
+      "series": 59,
+      "games": 136,
+      "rounds": 2746,
+      "atlas_series": 59
+    },
+    {
+      "event": "Game Changers NA - Split 2 2026",
+      "series": 9,
+      "games": 21,
+      "rounds": 442,
+      "atlas_series": 9
+    }
+  ]
+}

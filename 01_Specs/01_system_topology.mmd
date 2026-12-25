@@ -1,0 +1,33 @@
+flowchart TD
+    subgraph RAW["Local GRID data (never committed)"]
+        EV["val/events_*_grid.jsonl.zst<br/>event feed + observations"]
+        SUP["val-ability-supplements/*.jsonl.zst<br/>5 Hz cast / position / view"]
+        MET["meta/ series index"]
+    end
+    subgraph PIPE["skyscout pipeline (Python 3.12, offline)"]
+        EX["extract.py<br/>active game, rounds, winners,<br/>operator snapshots, cast cells"]
+        AG["aggregate.py<br/>merge fragments, rollups, QA gates"]
+        CLI["cli.py<br/>--scope gc_na_2026 / cloud9 / all"]
+    end
+    subgraph OUT["Aggregate-only outputs"]
+        BUN["web/data/aggregate.json<br/>+ aggregate.js wrapper"]
+        AUD["08_AuditReceipts/<br/>pipeline_run.json + series_audit.json"]
+    end
+    subgraph WEB["Static dashboard (no framework, offline)"]
+        U["Utility Atlas<br/>12x12 cast-origin heat + aim sectors"]
+        OP["Operator Profiler<br/>OP rounds, K/D, distance histogram"]
+        CO["Comp Ledger<br/>comps and round baselines"]
+        BR["Scouting Brief<br/>counter drills, Markdown export"]
+    end
+    MET --> CLI
+    EV --> EX
+    SUP --> EX
+    EX --> CLI
+    CLI --> AG
+    AG --> BUN
+    AG --> AUD
+    BUN --> U
+    BUN --> OP
+    BUN --> CO
+    BUN --> BR
+    RAW -. "aggregate only; no positions or raw rows" .-> OUT

@@ -1,0 +1,1439 @@
+{
+  "generated_at_utc": "2026-12-25T00:18:05+00:00",
+  "command": "python -m skyscout --scope gc_na_2026 --out web/data --audit-out ../08_AuditReceipts",
+  "scope": {
+    "id": "gc_na_2026",
+    "label": "Game Changers NA 2026 (Kickoff + Split 1 + Split 2)",
+    "events": [
+      "Game Changers NA - Kickoff 2026",
+      "Game Changers NA - Split 1 2026",
+      "Game Changers NA - Split 2 2026"
+    ],
+    "requested_series": 82,
+    "processed_series": 82,
+    "limit": null
+  },
+  "counts": {
+    "series": 82,
+    "games": 196,
+    "rounds": 4017,
+    "atlas_series": 82,
+    "atlas_casts": 126344,
+    "operator_kills": 1062,
+    "operator_deaths": 885,
+    "operator_kill_cells": 1062,
+    "operator_death_cells": 885
+  },
+  "qa": {
+    "utility_rollup_matches_ability": {
+      "ok": true,
+      "detail": 0
+    },
+    "unknown_abilities": {
+      "ok": true,
+      "detail": []
+    },
+    "comps_rounds_match_team_rounds": {
+      "ok": true,
+      "detail": 0
+    },
+    "operator_kill_cells_le_total": {
+      "ok": true,
+      "detail": [
+        1062,
+        1062
+      ]
+    },
+    "operator_death_cells_le_total": {
+      "ok": true,
+      "detail": [
+        885,
+        885
+      ]
+    },
+    "map_bounds_consistent": {
+      "ok": true,
+      "detail": [
+        "abyss",
+        "ascent",
+        "bind",
+        "breeze",
+        "corrode",
+        "fracture",
+        "haven",
+        "lotus",
+        "pearl",
+        "split",
+        "summit",
+        "sunset"
+      ]
+    },
+    "atlas_series_have_casts": {
+      "ok": true,
+      "detail": [
+        82,
+        126344
+      ]
+    }
+  },
+  "qa_all_ok": true,
+  "output": {
+    "file": "aggregate.json",
+    "bytes": 4861670,
+    "sha256": "ac443fdbe22bcebe070717a577746f5a75082b2ff9f87a5ab176a1e7859d1ad6"
+  },
+  "runtime_seconds": 324.77,
+  "series_seconds_sum": 323.17,
+  "environment": {
+    "python": "3.12.10",
+    "orjson": "3.12.0",
+    "zstandard": "0.25.0"
+  },
+  "series": [
+    {
+      "series_id": "2888822",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "Wadadaa vs Maui Wowie",
+      "maps": [
+        "bind",
+        "breeze"
+      ],
+      "games": 2,
+      "rounds": 41,
+      "rounds_resolved": 41,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1109,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888823",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "SEN Otters vs Evictix GC",
+      "maps": [
+        "corrode",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 41,
+      "rounds_resolved": 41,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1218,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888824",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "FlyQuest Red vs Ghost Gaming",
+      "maps": [
+        "abyss",
+        "corrode",
+        "pearl"
+      ],
+      "games": 3,
+      "rounds": 61,
+      "rounds_resolved": 61,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2080,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888825",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "100 Thieves GC vs Teevee",
+      "maps": [
+        "abyss",
+        "corrode",
+        "haven"
+      ],
+      "games": 3,
+      "rounds": 67,
+      "rounds_resolved": 67,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2257,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888826",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "SEN Otters vs Wadadaa",
+      "maps": [
+        "breeze",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 38,
+      "rounds_resolved": 38,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1021,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888827",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "Evictix GC vs Maui Wowie",
+      "maps": [
+        "breeze",
+        "haven"
+      ],
+      "games": 2,
+      "rounds": 41,
+      "rounds_resolved": 41,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1149,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888828",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "100 Thieves GC vs FlyQuest Red",
+      "maps": [
+        "bind",
+        "breeze",
+        "corrode"
+      ],
+      "games": 3,
+      "rounds": 63,
+      "rounds_resolved": 63,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2195,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888829",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "Teevee vs Ghost Gaming",
+      "maps": [
+        "abyss",
+        "haven",
+        "pearl"
+      ],
+      "games": 3,
+      "rounds": 62,
+      "rounds_resolved": 62,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2083,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888830",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "Ghost Gaming vs SEN Otters",
+      "maps": [
+        "haven",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 42,
+      "rounds_resolved": 42,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1494,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888831",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "Evictix GC vs 100 Thieves GC",
+      "maps": [
+        "abyss",
+        "breeze",
+        "haven"
+      ],
+      "games": 3,
+      "rounds": 61,
+      "rounds_resolved": 61,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1941,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888832",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "FlyQuest Red vs Wadadaa",
+      "maps": [
+        "corrode",
+        "haven",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 55,
+      "rounds_resolved": 55,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1649,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888833",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "SEN Otters vs 100 Thieves GC",
+      "maps": [
+        "breeze",
+        "corrode",
+        "haven"
+      ],
+      "games": 3,
+      "rounds": 69,
+      "rounds_resolved": 69,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2224,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888834",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "SEN Otters vs Wadadaa",
+      "maps": [
+        "corrode",
+        "haven",
+        "pearl",
+        "split"
+      ],
+      "games": 4,
+      "rounds": 104,
+      "rounds_resolved": 104,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 3410,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2888835",
+      "event": "Game Changers NA - Kickoff 2026",
+      "teams": "SEN Otters vs FlyQuest Red",
+      "maps": [
+        "bind",
+        "breeze",
+        "pearl",
+        "split"
+      ],
+      "games": 4,
+      "rounds": 84,
+      "rounds_resolved": 84,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2557,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934509",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": ":3 vs Ghost Gaming",
+      "maps": [
+        "haven",
+        "pearl",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 62,
+      "rounds_resolved": 62,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2114,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934511",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Puppy Thieves vs MVSK Secret",
+      "maps": [
+        "breeze",
+        "haven"
+      ],
+      "games": 2,
+      "rounds": 33,
+      "rounds_resolved": 33,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1073,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934512",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "FlyQuest Red vs Auraboros",
+      "maps": [
+        "haven",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 33,
+      "rounds_resolved": 33,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 963,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934513",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Wadadaa vs HyperSpeed Golden",
+      "maps": [
+        "bind",
+        "fracture"
+      ],
+      "games": 2,
+      "rounds": 33,
+      "rounds_resolved": 33,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1009,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934514",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SEN Otters vs Teevee",
+      "maps": [
+        "fracture",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 35,
+      "rounds_resolved": 35,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1072,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934515",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Shopify Rebellion Gold vs Frost White",
+      "maps": [
+        "pearl",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 32,
+      "rounds_resolved": 32,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1113,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934516",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SwimTrek Blue vs Monarch-X GC",
+      "maps": [
+        "bind",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 33,
+      "rounds_resolved": 33,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 980,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934517",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SaD GC vs EMPIRE GC",
+      "maps": [
+        "lotus",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 41,
+      "rounds_resolved": 41,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1190,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934521",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Ghost Gaming vs MVSK Secret",
+      "maps": [
+        "bind",
+        "haven",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 69,
+      "rounds_resolved": 69,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2147,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934522",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Shopify Rebellion Gold vs SEN Otters",
+      "maps": [
+        "haven",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 31,
+      "rounds_resolved": 31,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1056,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934523",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Monarch-X GC vs Frost White",
+      "maps": [
+        "bind",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 41,
+      "rounds_resolved": 41,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1549,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934524",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Puppy Thieves vs Wadadaa",
+      "maps": [
+        "bind",
+        "breeze",
+        "haven"
+      ],
+      "games": 3,
+      "rounds": 58,
+      "rounds_resolved": 58,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1970,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934525",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "FlyQuest Red vs SwimTrek Blue",
+      "maps": [
+        "lotus",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 42,
+      "rounds_resolved": 42,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1449,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934526",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": ":3 vs SaD GC",
+      "maps": [
+        "bind",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 47,
+      "rounds_resolved": 47,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1273,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934527",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Auraboros vs Teevee",
+      "maps": [
+        "bind",
+        "haven",
+        "lotus"
+      ],
+      "games": 3,
+      "rounds": 71,
+      "rounds_resolved": 71,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2132,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934528",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "HyperSpeed Golden vs EMPIRE GC",
+      "maps": [
+        "lotus",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 43,
+      "rounds_resolved": 43,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1235,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934530",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Wadadaa vs Ghost Gaming",
+      "maps": [
+        "fracture",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 33,
+      "rounds_resolved": 33,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1126,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934531",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SwimTrek Blue vs Puppy Thieves",
+      "maps": [
+        "haven",
+        "lotus"
+      ],
+      "games": 2,
+      "rounds": 42,
+      "rounds_resolved": 42,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1327,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934532",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SEN Otters vs Auraboros",
+      "maps": [
+        "haven",
+        "lotus",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 68,
+      "rounds_resolved": 68,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2098,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934534",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Frost White vs MVSK Secret",
+      "maps": [
+        "lotus",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 46,
+      "rounds_resolved": 46,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1370,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934529",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Shopify Rebellion Gold vs SaD GC",
+      "maps": [
+        "fracture",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 40,
+      "rounds_resolved": 40,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1049,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934533",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Teevee vs HyperSpeed Golden",
+      "maps": [
+        "haven",
+        "lotus",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 64,
+      "rounds_resolved": 64,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2109,
+      "dropped_abandoned_rounds": 1
+    },
+    {
+      "series_id": "2934535",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Monarch-X GC vs EMPIRE GC",
+      "maps": [
+        "haven",
+        "pearl",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 55,
+      "rounds_resolved": 55,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1855,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934536",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": ":3 vs FlyQuest Red",
+      "maps": [
+        "haven",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 42,
+      "rounds_resolved": 42,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1193,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934537",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Puppy Thieves vs Shopify Rebellion Gold",
+      "maps": [
+        "haven",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 44,
+      "rounds_resolved": 44,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1292,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934538",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "FlyQuest Red vs SEN Otters",
+      "maps": [
+        "haven",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 56,
+      "rounds_resolved": 56,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1567,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934539",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SwimTrek Blue vs Wadadaa",
+      "maps": [
+        "fracture",
+        "lotus",
+        "pearl"
+      ],
+      "games": 3,
+      "rounds": 57,
+      "rounds_resolved": 57,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2117,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934541",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": ":3 vs EMPIRE GC",
+      "maps": [
+        "lotus",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 39,
+      "rounds_resolved": 39,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1321,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934540",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Monarch-X GC vs SaD GC",
+      "maps": [
+        "lotus",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 39,
+      "rounds_resolved": 39,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1229,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934542",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Frost White vs HyperSpeed Golden",
+      "maps": [
+        "haven",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 50,
+      "rounds_resolved": 50,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1620,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934544",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Auraboros vs MVSK Secret",
+      "maps": [
+        "breeze",
+        "haven",
+        "lotus"
+      ],
+      "games": 3,
+      "rounds": 56,
+      "rounds_resolved": 56,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1639,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934545",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Ghost Gaming vs Teevee",
+      "maps": [
+        "haven",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 45,
+      "rounds_resolved": 45,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1418,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934549",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SaD GC vs SwimTrek Blue",
+      "maps": [
+        "fracture",
+        "haven"
+      ],
+      "games": 2,
+      "rounds": 42,
+      "rounds_resolved": 42,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1118,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934547",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SEN Otters vs MVSK Secret",
+      "maps": [
+        "haven",
+        "lotus"
+      ],
+      "games": 2,
+      "rounds": 49,
+      "rounds_resolved": 49,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1508,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934548",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": ":3 vs Wadadaa",
+      "maps": [
+        "lotus",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 46,
+      "rounds_resolved": 46,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1883,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934551",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Auraboros vs Frost White",
+      "maps": [
+        "ascent",
+        "haven"
+      ],
+      "games": 2,
+      "rounds": 37,
+      "rounds_resolved": 37,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1077,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934546",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "FlyQuest Red vs Puppy Thieves",
+      "maps": [
+        "fracture",
+        "haven",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 46,
+      "rounds_resolved": 46,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1368,
+      "dropped_abandoned_rounds": 13
+    },
+    {
+      "series_id": "2934550",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Ghost Gaming vs Monarch-X GC",
+      "maps": [
+        "pearl",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 36,
+      "rounds_resolved": 36,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1223,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934552",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "EMPIRE GC vs Teevee",
+      "maps": [
+        "ascent",
+        "haven"
+      ],
+      "games": 2,
+      "rounds": 40,
+      "rounds_resolved": 40,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1139,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934555",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "FlyQuest Red vs Ghost Gaming",
+      "maps": [
+        "pearl",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 40,
+      "rounds_resolved": 40,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1489,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934557",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SEN Otters vs EMPIRE GC",
+      "maps": [
+        "ascent",
+        "haven"
+      ],
+      "games": 2,
+      "rounds": 39,
+      "rounds_resolved": 39,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1024,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934558",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Monarch-X GC vs MVSK Secret",
+      "maps": [
+        "lotus",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 34,
+      "rounds_resolved": 34,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 985,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934559",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": ":3 vs Frost White",
+      "maps": [
+        "ascent",
+        "lotus"
+      ],
+      "games": 2,
+      "rounds": 46,
+      "rounds_resolved": 46,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1335,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934560",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Ghost Gaming vs SaD GC",
+      "maps": [
+        "ascent",
+        "haven",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 56,
+      "rounds_resolved": 56,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1759,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934561",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": ":3 vs MVSK Secret",
+      "maps": [
+        "pearl",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 38,
+      "rounds_resolved": 38,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1274,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934562",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Shopify Rebellion Gold vs Ghost Gaming",
+      "maps": [
+        "haven",
+        "lotus",
+        "split"
+      ],
+      "games": 3,
+      "rounds": 62,
+      "rounds_resolved": 62,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1704,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934563",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Wadadaa vs FlyQuest Red",
+      "maps": [
+        "ascent",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 41,
+      "rounds_resolved": 41,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1177,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934564",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Puppy Thieves vs :3",
+      "maps": [
+        "ascent",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 40,
+      "rounds_resolved": 40,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1232,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934565",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SwimTrek Blue vs SEN Otters",
+      "maps": [
+        "ascent",
+        "fracture"
+      ],
+      "games": 2,
+      "rounds": 35,
+      "rounds_resolved": 35,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 982,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934566",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "FlyQuest Red vs Ghost Gaming",
+      "maps": [
+        "breeze",
+        "haven"
+      ],
+      "games": 2,
+      "rounds": 43,
+      "rounds_resolved": 43,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1362,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934567",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Wadadaa vs Shopify Rebellion Gold",
+      "maps": [
+        "ascent",
+        "breeze",
+        "pearl"
+      ],
+      "games": 3,
+      "rounds": 60,
+      "rounds_resolved": 60,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2309,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934568",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SwimTrek Blue vs Puppy Thieves",
+      "maps": [
+        "fracture",
+        "lotus"
+      ],
+      "games": 2,
+      "rounds": 37,
+      "rounds_resolved": 37,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1140,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934569",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SEN Otters vs :3",
+      "maps": [
+        "ascent",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 44,
+      "rounds_resolved": 44,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1550,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934570",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SEN Otters vs Ghost Gaming",
+      "maps": [
+        "haven",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 61,
+      "rounds_resolved": 61,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1998,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934571",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Shopify Rebellion Gold vs Puppy Thieves",
+      "maps": [
+        "breeze",
+        "split"
+      ],
+      "games": 2,
+      "rounds": 35,
+      "rounds_resolved": 35,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 863,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934572",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "SwimTrek Blue vs FlyQuest Red",
+      "maps": [
+        "breeze",
+        "fracture"
+      ],
+      "games": 2,
+      "rounds": 39,
+      "rounds_resolved": 39,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1373,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934573",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Ghost Gaming vs Shopify Rebellion Gold",
+      "maps": [
+        "breeze",
+        "lotus"
+      ],
+      "games": 2,
+      "rounds": 36,
+      "rounds_resolved": 36,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 896,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934574",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Shopify Rebellion Gold vs FlyQuest Red",
+      "maps": [
+        "ascent",
+        "breeze",
+        "haven",
+        "lotus",
+        "split"
+      ],
+      "games": 5,
+      "rounds": 103,
+      "rounds_resolved": 103,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2991,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2934575",
+      "event": "Game Changers NA - Split 1 2026",
+      "teams": "Shopify Rebellion Gold vs SwimTrek Blue",
+      "maps": [
+        "ascent",
+        "breeze",
+        "fracture",
+        "lotus"
+      ],
+      "games": 4,
+      "rounds": 81,
+      "rounds_resolved": 81,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 2302,
+      "dropped_abandoned_rounds": 1
+    },
+    {
+      "series_id": "2972877",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "Cloud9 GC vs ROSO GC",
+      "maps": [
+        "lotus",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 36,
+      "rounds_resolved": 36,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1251,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2972883",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "Cloud9 GC vs FlyQuest Red",
+      "maps": [
+        "haven",
+        "pearl"
+      ],
+      "games": 2,
+      "rounds": 46,
+      "rounds_resolved": 46,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1703,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2972893",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "Cloud9 GC vs The Spiders",
+      "maps": [
+        "lotus",
+        "summit"
+      ],
+      "games": 2,
+      "rounds": 47,
+      "rounds_resolved": 47,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1506,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2972904",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "Cloud9 GC vs :3",
+      "maps": [
+        "lotus",
+        "split",
+        "summit"
+      ],
+      "games": 3,
+      "rounds": 63,
+      "rounds_resolved": 63,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1962,
+      "dropped_abandoned_rounds": 1
+    },
+    {
+      "series_id": "2972913",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "Revitalize GC vs Cloud9 GC",
+      "maps": [
+        "haven",
+        "lotus"
+      ],
+      "games": 2,
+      "rounds": 39,
+      "rounds_resolved": 39,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1124,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2972924",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "Los Chudeles vs Cloud9 GC",
+      "maps": [
+        "haven",
+        "lotus"
+      ],
+      "games": 2,
+      "rounds": 40,
+      "rounds_resolved": 40,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1309,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2972926",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "SEN Otters vs Cloud9 GC",
+      "maps": [
+        "lotus",
+        "split",
+        "summit"
+      ],
+      "games": 3,
+      "rounds": 66,
+      "rounds_resolved": 66,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1992,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2972931",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "Cloud9 GC vs SwimTrek Blue",
+      "maps": [
+        "haven",
+        "sunset"
+      ],
+      "games": 2,
+      "rounds": 43,
+      "rounds_resolved": 43,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1428,
+      "dropped_abandoned_rounds": 0
+    },
+    {
+      "series_id": "2972936",
+      "event": "Game Changers NA - Split 2 2026",
+      "teams": "HIMMERS vs Cloud9 GC",
+      "maps": [
+        "abyss",
+        "ascent",
+        "lotus"
+      ],
+      "games": 3,
+      "rounds": 62,
+      "rounds_resolved": 62,
+      "low_rate": false,
+      "atlas_included": true,
+      "supplement_ok": 1966,
+      "dropped_abandoned_rounds": 0
+    }
+  ],
+  "excluded": []
+}
